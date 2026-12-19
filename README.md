@@ -71,6 +71,7 @@ Fifty short geography videos made from real photos and clips from open-licence s
 | 42 | Urdu | [videos/42-anatolia-ur.mp4](videos/42-anatolia-ur.mp4) | Anatolia | اناطولیہ |
 | 43 | English | [videos/43-carpathian-mountains-en.mp4](videos/43-carpathian-mountains-en.mp4) | Carpathian Mountains | کارپیتھین پہاڑ |
 | 44 | Urdu | [videos/44-volga-river-ur.mp4](videos/44-volga-river-ur.mp4) | Volga River | دریائے والگا |
+| 45 | English | [videos/45-ural-mountains-en.mp4](videos/45-ural-mountains-en.mp4) | Ural Mountains | یورال پہاڑ |
 
 ## Credits and licences
 
@@ -472,6 +473,14 @@ Pitteri, Giovanni Marco, licence Public domain.
 - Photo: [Ivan Aivazovsky, Volga near Zhiguli.jpg](https://commons.wikimedia.org/wiki/File:Ivan_Aivazovsky,_Volga_near_Zhiguli.jpg), by Ivan Aivazovsky, licence Public domain.
 - Clip: [Navigating a lock on the Volga River (time-lapse).webm](https://commons.wikimedia.org/wiki/File:Navigating_a_lock_on_the_Volga_River_(time-lapse).webm), by Vitaliy Voland, licence CC BY 3.0.
 - Clip: [Kuybyshev Railway 2023-09 1693654484.webm](https://commons.wikimedia.org/wiki/File:Kuybyshev_Railway_2023-09_1693654484.webm), by Artyom Svetlov, licence CC BY-SA 4.0.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 45. Ural Mountains (English)
+
+- Photo: [Mountain landscape in the Circumpolar Urals.jpg](https://commons.wikimedia.org/wiki/File:Mountain_landscape_in_the_Circumpolar_Urals.jpg), by ugraland [1] from Moscow, Russia, licence CC BY 2.0.
+- Photo: [Winter topographies no. 6 (Tundra at the Foot of the Ural Mountains) (6452121149).jpg](https://commons.wikimedia.org/wiki/File:Winter_topographies_no._6_(Tundra_at_the_Foot_of_the_Ural_Mountains)_(6452121149).jpg), by Rising Damp, licence CC BY 2.0.
+- Photo: [Mountain lakes and clouds over snowy peaks in Urals.jpg](https://commons.wikimedia.org/wiki/File:Mountain_lakes_and_clouds_over_snowy_peaks_in_Urals.jpg), by ugraland [1] from Moscow, Russia, licence CC BY 2.0.
+- Photo: [Boreal forest in the Urals mountaing.jpg](https://commons.wikimedia.org/wiki/File:Boreal_forest_in_the_Urals_mountaing.jpg), by Apollinary Vasnetsov, licence CC BY-SA 3.0.
 - Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
 
 ## Licence of this project
