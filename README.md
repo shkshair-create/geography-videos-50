@@ -72,6 +72,7 @@ Fifty short geography videos made from real photos and clips from open-licence s
 | 43 | English | [videos/43-carpathian-mountains-en.mp4](videos/43-carpathian-mountains-en.mp4) | Carpathian Mountains | کارپیتھین پہاڑ |
 | 44 | Urdu | [videos/44-volga-river-ur.mp4](videos/44-volga-river-ur.mp4) | Volga River | دریائے والگا |
 | 45 | English | [videos/45-ural-mountains-en.mp4](videos/45-ural-mountains-en.mp4) | Ural Mountains | یورال پہاڑ |
+| 46 | Urdu | [videos/46-siberian-taiga-ur.mp4](videos/46-siberian-taiga-ur.mp4) | Siberian Taiga | سائبیریا کا تائیگا |
 
 ## Credits and licences
 
@@ -481,6 +482,14 @@ Pitteri, Giovanni Marco, licence Public domain.
 - Photo: [Winter topographies no. 6 (Tundra at the Foot of the Ural Mountains) (6452121149).jpg](https://commons.wikimedia.org/wiki/File:Winter_topographies_no._6_(Tundra_at_the_Foot_of_the_Ural_Mountains)_(6452121149).jpg), by Rising Damp, licence CC BY 2.0.
 - Photo: [Mountain lakes and clouds over snowy peaks in Urals.jpg](https://commons.wikimedia.org/wiki/File:Mountain_lakes_and_clouds_over_snowy_peaks_in_Urals.jpg), by ugraland [1] from Moscow, Russia, licence CC BY 2.0.
 - Photo: [Boreal forest in the Urals mountaing.jpg](https://commons.wikimedia.org/wiki/File:Boreal_forest_in_the_Urals_mountaing.jpg), by Apollinary Vasnetsov, licence CC BY-SA 3.0.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 46. Siberian Taiga (Urdu)
+
+- Photo: [Lake Baikal, Pine forest, Siberian taiga, Siberia, Russia.jpg](https://commons.wikimedia.org/wiki/File:Lake_Baikal,_Pine_forest,_Siberian_taiga,_Siberia,_Russia.jpg), by Vyacheslav Argenberg, licence CC BY 4.0.
+- Photo: [Lake Baikal, Siberian mixed taiga forest, Siberia, Russia.jpg](https://commons.wikimedia.org/wiki/File:Lake_Baikal,_Siberian_mixed_taiga_forest,_Siberia,_Russia.jpg), by Vyacheslav Argenberg, licence CC BY 4.0.
+- Photo: [Lake Baikal, Siberian taiga forest, Siberia, Russia.jpg](https://commons.wikimedia.org/wiki/File:Lake_Baikal,_Siberian_taiga_forest,_Siberia,_Russia.jpg), by Vyacheslav Argenberg, licence CC BY 4.0.
+- Photo: [Ergaki, Forest clearing in taiga, Sayan Mountains, Siberia, Russia.jpg](https://commons.wikimedia.org/wiki/File:Ergaki,_Forest_clearing_in_taiga,_Sayan_Mountains,_Siberia,_Russia.jpg), by Vyacheslav Argenberg, licence CC BY 4.0.
 - Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
 
 ## Licence of this project
