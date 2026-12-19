@@ -75,6 +75,7 @@ Fifty short geography videos made from real photos and clips from open-licence s
 | 46 | Urdu | [videos/46-siberian-taiga-ur.mp4](videos/46-siberian-taiga-ur.mp4) | Siberian Taiga | سائبیریا کا تائیگا |
 | 47 | English | [videos/47-pantanal-en.mp4](videos/47-pantanal-en.mp4) | Pantanal | پانٹانال |
 | 48 | Urdu | [videos/48-patagonia-ur.mp4](videos/48-patagonia-ur.mp4) | Patagonia | پیٹاگونیا |
+| 49 | English | [videos/49-mississippi-river-en.mp4](videos/49-mississippi-river-en.mp4) | Mississippi River | دریائے مسیسیپی |
 
 ## Credits and licences
 
@@ -511,6 +512,16 @@ Pitteri, Giovanni Marco, licence Public domain.
 - Photo: [Chile (8), Patagonia, Cerro Castillo, village scene.JPG](https://commons.wikimedia.org/wiki/File:Chile_(8),_Patagonia,_Cerro_Castillo,_village_scene.JPG), by Vincent van Zeijst, licence CC BY-SA 3.0.
 - Clip: [Time-lapse of Patagonia, Argentina.webm](https://commons.wikimedia.org/wiki/File:Time-lapse_of_Patagonia,_Argentina.webm), by Erico Schulz, licence CC BY 3.0.
 - Clip: [Low clouds, fog and snow in Patagonia (CIRA 2018-06-11).webm](https://commons.wikimedia.org/wiki/File:Low_clouds,_fog_and_snow_in_Patagonia_(CIRA_2018-06-11).webm), by GOES imagery: CSU/CIRA & NOAA, licence Public domain.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 49. Mississippi River (English)
+
+- Photo: [Caruthersville-Mississippi-River-mo.jpg](https://commons.wikimedia.org/wiki/File:Caruthersville-Mississippi-River-mo.jpg), by Brian Stansberry, licence CC BY 4.0.
+- Photo: [Mississippi River (30469279615).jpg](https://commons.wikimedia.org/wiki/File:Mississippi_River_(30469279615).jpg), by U.S. Fish and Wildlife Service - Midwest Region, licence Public domain.
+- Photo: [Landscape Over The Mississippi (155785175).jpeg](https://commons.wikimedia.org/wiki/File:Landscape_Over_The_Mississippi_(155785175).jpeg), by Yinan Chen, licence CC BY 3.0.
+- Photo: [Mississippi River (189140379).jpeg](https://commons.wikimedia.org/wiki/File:Mississippi_River_(189140379).jpeg), by Alexander, licence CC BY 3.0.
+- Clip: [Crossing over the Mississippi on the California Zephyr - June 2022 - Sarah Stierch.webm](https://commons.wikimedia.org/wiki/File:Crossing_over_the_Mississippi_on_the_California_Zephyr_-_June_2022_-_Sarah_Stierch.webm), by Missvain, licence CC BY 4.0.
+- Clip: [The Rivers of the Mississippi Watershed.webm](https://commons.wikimedia.org/wiki/File:The_Rivers_of_the_Mississippi_Watershed.webm), by NASA's Scientific Visualization Studio, licence Public domain.
 - Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
 
 ## Licence of this project
