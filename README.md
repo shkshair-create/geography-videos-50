@@ -52,6 +52,10 @@ Fifty short geography videos made from real photos and clips from open-licence s
 | 23 | English | [videos/23-congo-basin-en.mp4](videos/23-congo-basin-en.mp4) | Congo Basin | کانگو کا طاس |
 | 24 | Urdu | [videos/24-the-alps-ur.mp4](videos/24-the-alps-ur.mp4) | The Alps | الپس |
 | 25 | English | [videos/25-danube-river-en.mp4](videos/25-danube-river-en.mp4) | Danube River | دریائے ڈینیوب |
+| 26 | Urdu | [videos/26-norway-fjords-ur.mp4](videos/26-norway-fjords-ur.mp4) | Norway's Fjords | ناروے کے فیورڈز |
+| 27 | English | [videos/27-gobi-desert-en.mp4](videos/27-gobi-desert-en.mp4) | Gobi Desert | گوبی صحرا |
+| 28 | Urdu | [videos/28-lake-baikal-ur.mp4](videos/28-lake-baikal-ur.mp4) | Lake Baikal | جھیل بائیکال |
+| 29 | English | [videos/29-tibetan-plateau-en.mp4](videos/29-tibetan-plateau-en.mp4) | Tibetan Plateau | تبتی سطح مرتفع |
 
 ## Credits and licences
 
@@ -280,6 +284,46 @@ Pitteri, Giovanni Marco, licence Public domain.
 - Photo: [Confluence of the Danube and Morava rivers in August 2026.jpg](https://commons.wikimedia.org/wiki/File:Confluence_of_the_Danube_and_Morava_rivers_in_August_2026.jpg), by Akkbula, licence CC BY-SA 4.0.
 - Clip: [Portile de fier 1, Danube river, Romania, 2011.06.13.webm](https://commons.wikimedia.org/wiki/File:Portile_de_fier_1,_Danube_river,_Romania,_2011.06.13.webm), by cargokill, licence CC BY 3.0.
 - Clip: [Danube 2025 vs 2026.webm](https://commons.wikimedia.org/wiki/File:Danube_2025_vs_2026.webm), by contains modified Copernicus Sentinel data (2025/26), processed by the European Space Agency, licence CC BY-SA 3.0 igo.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 26. Norway's Fjords (Urdu)
+
+- Photo: [Autumn landscape near Gullesfjordbotn, Hinnøya, 2010 September.jpg](https://commons.wikimedia.org/wiki/File:Autumn_landscape_near_Gullesfjordbotn,_Hinn%C3%B8ya,_2010_September.jpg), by Ximonic (Simo Räsänen), licence CC BY-SA 3.0.
+- Photo: [Frosty Raftsundet landscape with Trolltindan in morning, 2012 October.JPG](https://commons.wikimedia.org/wiki/File:Frosty_Raftsundet_landscape_with_Trolltindan_in_morning,_2012_October.JPG), by Ximonic (Simo Räsänen), licence CC BY-SA 3.0.
+- Photo: [At Lyngen fjord, Spåkenes in 2012 June.jpg](https://commons.wikimedia.org/wiki/File:At_Lyngen_fjord,_Sp%C3%A5kenes_in_2012_June.jpg), by Ximonic (Simo Räsänen), licence CC BY-SA 3.0.
+- Photo: [Fucus vesiculosus at Lyngen fjord, Troms, Norway, 2015 September.jpg](https://commons.wikimedia.org/wiki/File:Fucus_vesiculosus_at_Lyngen_fjord,_Troms,_Norway,_2015_September.jpg), by Ximonic (Simo Räsänen), licence CC BY-SA 4.0.
+- Clip: [Schwanenfamilie in Norwegen, Våge, Insel Tysnes 2H1A9908.webm](https://commons.wikimedia.org/wiki/File:Schwanenfamilie_in_Norwegen,_V%C3%A5ge,_Insel_Tysnes_2H1A9908.webm), by Kora27, licence CC BY-SA 4.0.
+- Clip: [WIKITONGUES- Ljóni speaking Icelandic.webm](https://commons.wikimedia.org/wiki/File:WIKITONGUES-_Lj%C3%B3ni_speaking_Icelandic.webm), by Wikitongues, licence CC BY 3.0.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 27. Gobi Desert (English)
+
+- Photo: [Gobi, krajobraz pustyni (23).jpg](https://commons.wikimedia.org/wiki/File:Gobi,_krajobraz_pustyni_(23).jpg), by Marcin Konsek, licence CC BY-SA 4.0.
+- Photo: [Gobi Desert 2023 in Ömnögovi Province, Mongolia 54.jpg](https://commons.wikimedia.org/wiki/File:Gobi_Desert_2023_in_%C3%96mn%C3%B6govi_Province,_Mongolia_54.jpg), by ノボホショコロトソ, licence CC BY-SA 3.0.
+- Photo: [Gobi Desert 2023 in Ömnögovi Province, Mongolia 21.jpg](https://commons.wikimedia.org/wiki/File:Gobi_Desert_2023_in_%C3%96mn%C3%B6govi_Province,_Mongolia_21.jpg), by ノボホショコロトソ, licence CC BY-SA 3.0.
+- Photo: [Gobi Desert 2023 in Ömnögovi Province, Mongolia 22.jpg](https://commons.wikimedia.org/wiki/File:Gobi_Desert_2023_in_%C3%96mn%C3%B6govi_Province,_Mongolia_22.jpg), by ノボホショコロトソ, licence CC BY-SA 3.0.
+- Clip: [Dust Plume Kicked up Over the Gobi Desert (CIRA 2024-06-22 - labels).webm](https://commons.wikimedia.org/wiki/File:Dust_Plume_Kicked_up_Over_the_Gobi_Desert_(CIRA_2024-06-22_-_labels).webm), by Himawari imagery: CSU/CIRA & JMA/JAXA, licence Public domain.
+- Clip: [Dust Plume Kicked up Over the Gobi Desert (CIRA 2024-06-22 - nolabels portrait).webm](https://commons.wikimedia.org/wiki/File:Dust_Plume_Kicked_up_Over_the_Gobi_Desert_(CIRA_2024-06-22_-_nolabels_portrait).webm), by Himawari imagery: CSU/CIRA & JMA/JAXA, licence Public domain.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 28. Lake Baikal (Urdu)
+
+- Photo: [Olkhon Island, Capes, cliffs at sunset, Lake Baikal, Russia.jpg](https://commons.wikimedia.org/wiki/File:Olkhon_Island,_Capes,_cliffs_at_sunset,_Lake_Baikal,_Russia.jpg), by Vyacheslav Argenberg, licence CC BY 4.0.
+- Photo: [Olkhon Island, Capes at sunset, Lake Baikal, Russia.jpg](https://commons.wikimedia.org/wiki/File:Olkhon_Island,_Capes_at_sunset,_Lake_Baikal,_Russia.jpg), by Vyacheslav Argenberg, licence CC BY 4.0.
+- Photo: [Cape Burhan, Olkhon Island, Lake Baikal, Russia.jpg](https://commons.wikimedia.org/wiki/File:Cape_Burhan,_Olkhon_Island,_Lake_Baikal,_Russia.jpg), by Vyacheslav Argenberg, licence CC BY 4.0.
+- Photo: [Lake Baikal, Siberian mixed taiga forest, Siberia, Russia.jpg](https://commons.wikimedia.org/wiki/File:Lake_Baikal,_Siberian_mixed_taiga_forest,_Siberia,_Russia.jpg), by Vyacheslav Argenberg, licence CC BY 4.0.
+- Clip: [Angara-Lake Baikal.ogv](https://commons.wikimedia.org/wiki/File:Angara-Lake_Baikal.ogv), by Patrick, licence CC BY 3.0.
+- Clip: [Байкал из окна поезда.webm](https://commons.wikimedia.org/wiki/File:%D0%91%D0%B0%D0%B9%D0%BA%D0%B0%D0%BB_%D0%B8%D0%B7_%D0%BE%D0%BA%D0%BD%D0%B0_%D0%BF%D0%BE%D0%B5%D0%B7%D0%B4%D0%B0.webm), by Legioner2016, licence CC BY-SA 4.0.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 29. Tibetan Plateau (English)
+
+- Photo: [Tibetan Plateau landscape.jpg](https://commons.wikimedia.org/wiki/File:Tibetan_Plateau_landscape.jpg), by Jan Kranendonk (https://www.jankranendonk.nl), licence CC BY-SA 4.0.
+- Photo: [Landscape of the Tibetan Plateau.jpg](https://commons.wikimedia.org/wiki/File:Landscape_of_the_Tibetan_Plateau.jpg), by Jan Kranendonk (https://www.jankranendonk.nl), licence CC BY-SA 4.0.
+- Photo: [Tibetan Plateau (MODIS 2020-06-13).jpg](https://commons.wikimedia.org/wiki/File:Tibetan_Plateau_(MODIS_2020-06-13).jpg), by MODIS Land Rapid Response Team, NASA GSFC, licence Public domain.
+- Photo: [Tibetan Plateau (MODIS 2020-09-20).jpg](https://commons.wikimedia.org/wiki/File:Tibetan_Plateau_(MODIS_2020-09-20).jpg), by MODIS Land Rapid Response Team, NASA GSFC, licence Public domain.
+- Clip: [Aerosol Accumulation Over The Tibetan Plateau And Himalayan Foothills.ogv](https://commons.wikimedia.org/wiki/File:Aerosol_Accumulation_Over_The_Tibetan_Plateau_And_Himalayan_Foothills.ogv), by NASA/Sally Bensusen, licence Public domain.
+- Clip: [Urban Sprawl in Beijing, China.ogv](https://commons.wikimedia.org/wiki/File:Urban_Sprawl_in_Beijing,_China.ogv), by NASA/Goddard Space Flight Center, licence Public domain.
 - Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
 
 ## Licence of this project
