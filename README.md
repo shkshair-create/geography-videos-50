@@ -76,6 +76,7 @@ Fifty short geography videos made from real photos and clips from open-licence s
 | 47 | English | [videos/47-pantanal-en.mp4](videos/47-pantanal-en.mp4) | Pantanal | پانٹانال |
 | 48 | Urdu | [videos/48-patagonia-ur.mp4](videos/48-patagonia-ur.mp4) | Patagonia | پیٹاگونیا |
 | 49 | English | [videos/49-mississippi-river-en.mp4](videos/49-mississippi-river-en.mp4) | Mississippi River | دریائے مسیسیپی |
+| 50 | Urdu | [videos/50-greenland-ice-sheet-ur.mp4](videos/50-greenland-ice-sheet-ur.mp4) | Greenland Ice Sheet | گرین لینڈ کی برف کی چادر |
 
 ## Credits and licences
 
@@ -522,6 +523,16 @@ Pitteri, Giovanni Marco, licence Public domain.
 - Photo: [Mississippi River (189140379).jpeg](https://commons.wikimedia.org/wiki/File:Mississippi_River_(189140379).jpeg), by Alexander, licence CC BY 3.0.
 - Clip: [Crossing over the Mississippi on the California Zephyr - June 2022 - Sarah Stierch.webm](https://commons.wikimedia.org/wiki/File:Crossing_over_the_Mississippi_on_the_California_Zephyr_-_June_2022_-_Sarah_Stierch.webm), by Missvain, licence CC BY 4.0.
 - Clip: [The Rivers of the Mississippi Watershed.webm](https://commons.wikimedia.org/wiki/File:The_Rivers_of_the_Mississippi_Watershed.webm), by NASA's Scientific Visualization Studio, licence Public domain.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 50. Greenland Ice Sheet (Urdu)
+
+- Photo: [Sea Ice off East Coast of Greenland (MODIS 2020-08-31).jpg](https://commons.wikimedia.org/wiki/File:Sea_Ice_off_East_Coast_of_Greenland_(MODIS_2020-08-31).jpg), by MODIS Land Rapid Response Team, NASA GSFC, licence Public domain.
+- Photo: [Chutes and Fissures in Greenland (17572779961).jpg](https://commons.wikimedia.org/wiki/File:Chutes_and_Fissures_in_Greenland_(17572779961).jpg), by NASA Goddard Space Flight Center from Greenbelt, MD, USA, licence Public domain.
+- Photo: [August in Greenland (MODIS 2021-08-19).jpg](https://commons.wikimedia.org/wiki/File:August_in_Greenland_(MODIS_2021-08-19).jpg), by MODIS Land Rapid Response Team, NASA GSFC, licence Public domain.
+- Photo: [Britishcolumbiafires tmo 2018225 lrg.jpg](https://commons.wikimedia.org/wiki/File:Britishcolumbiafires_tmo_2018225_lrg.jpg), by NASA Earth Observatory images by Lauren Dauphin, using MODIS data from LANCE/EOSDIS Rapid Response and Landsat data from, licence Public domain.
+- Clip: [Greenland Ice Mass Loss 2002-2023 (SVS31156 - gris 200204-202311 2160p6).webm](https://commons.wikimedia.org/wiki/File:Greenland_Ice_Mass_Loss_2002-2023_(SVS31156_-_gris_200204-202311_2160p6).webm), by NASA's Scientific Visualization Studio - NASA/JPL CalTech/Felix W. Landerer, Marit Jentoft-Nilsen, licence Public domain.
+- Clip: [Greenland Ice Mass Loss 2002-2023 (SVS31156 - gris i 200204-202311 2160p6).webm](https://commons.wikimedia.org/wiki/File:Greenland_Ice_Mass_Loss_2002-2023_(SVS31156_-_gris_i_200204-202311_2160p6).webm), by NASA's Scientific Visualization Studio - NASA/JPL CalTech/Felix W. Landerer, Marit Jentoft-Nilsen, licence Public domain.
 - Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
 
 ## Licence of this project
