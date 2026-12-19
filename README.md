@@ -69,6 +69,7 @@ Fifty short geography videos made from real photos and clips from open-licence s
 | 40 | Urdu | [videos/40-caspian-sea-ur.mp4](videos/40-caspian-sea-ur.mp4) | Caspian Sea | بحیرہ کیسپین |
 | 41 | English | [videos/41-iranian-plateau-en.mp4](videos/41-iranian-plateau-en.mp4) | Iranian Plateau | ایرانی سطح مرتفع |
 | 42 | Urdu | [videos/42-anatolia-ur.mp4](videos/42-anatolia-ur.mp4) | Anatolia | اناطولیہ |
+| 43 | English | [videos/43-carpathian-mountains-en.mp4](videos/43-carpathian-mountains-en.mp4) | Carpathian Mountains | کارپیتھین پہاڑ |
 
 ## Credits and licences
 
@@ -451,6 +452,16 @@ Pitteri, Giovanni Marco, licence Public domain.
 - Photo: [Ravenna, S.Apollinare nuovo, SS. Anatolia & Vittoria.JPG](https://commons.wikimedia.org/wiki/File:Ravenna,_S.Apollinare_nuovo,_SS._Anatolia_%26_Vittoria.JPG), by Sailko, derivative by Fulvio314, licence CC BY-SA 3.0.
 - Clip: [Mount Ararat orbit with path names, PeakNav 3D terrain render.webm](https://commons.wikimedia.org/wiki/File:Mount_Ararat_orbit_with_path_names,_PeakNav_3D_terrain_render.webm), by Upabjojr, licence CC BY 4.0.
 - Clip: [Mount Ararat orbit with path names, PeakNav 3D terrain render, vertical.webm](https://commons.wikimedia.org/wiki/File:Mount_Ararat_orbit_with_path_names,_PeakNav_3D_terrain_render,_vertical.webm), by Upabjojr, licence CC BY 4.0.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 43. Carpathian Mountains (English)
+
+- Photo: [Найкращі миті життя.jpg](https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D0%B9%D0%BA%D1%80%D0%B0%D1%89%D1%96_%D0%BC%D0%B8%D1%82%D1%96_%D0%B6%D0%B8%D1%82%D1%82%D1%8F.jpg), by Misha Reme, licence CC BY-SA 4.0.
+- Photo: [Snow on the Carpathian Mountains, Romania.JPG](https://commons.wikimedia.org/wiki/File:Snow_on_the_Carpathian_Mountains,_Romania.JPG), by Sb2s3, licence CC BY-SA 4.0.
+- Photo: [Carpathian Mountains (Unsplash hmyVTVUxQek).jpg](https://commons.wikimedia.org/wiki/File:Carpathian_Mountains_(Unsplash_hmyVTVUxQek).jpg), by Anastasia Petrova anastasia_p, licence CC0.
+- Photo: [Picturesque landscape of the Carpathian Mountains (54782797194).jpg](https://commons.wikimedia.org/wiki/File:Picturesque_landscape_of_the_Carpathian_Mountains_(54782797194).jpg), by AS Photography from Poland, licence CC BY 4.0.
+- Clip: [Карпатське море.webm](https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%80%D0%BF%D0%B0%D1%82%D1%81%D1%8C%D0%BA%D0%B5_%D0%BC%D0%BE%D1%80%D0%B5.webm), by Maksym Popelnyukh, licence CC BY-SA 4.0.
+- Clip: [Водоспад Шепітський Гук малий.webm](https://commons.wikimedia.org/wiki/File:%D0%92%D0%BE%D0%B4%D0%BE%D1%81%D0%BF%D0%B0%D0%B4_%D0%A8%D0%B5%D0%BF%D1%96%D1%82%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%93%D1%83%D0%BA_%D0%BC%D0%B0%D0%BB%D0%B8%D0%B9.webm), by Gudyma s, licence CC BY-SA 3.0.
 - Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
 
 ## Licence of this project
