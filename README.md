@@ -46,6 +46,12 @@ Fifty short geography videos made from real photos and clips from open-licence s
 | 17 | English | [videos/17-amazon-river-en.mp4](videos/17-amazon-river-en.mp4) | Amazon River | دریائے ایمازون |
 | 18 | Urdu | [videos/18-andes-mountains-ur.mp4](videos/18-andes-mountains-ur.mp4) | Andes Mountains | اینڈیز کے پہاڑ |
 | 19 | English | [videos/19-mount-everest-en.mp4](videos/19-mount-everest-en.mp4) | Mount Everest | ماؤنٹ ایورسٹ |
+| 20 | Urdu | [videos/20-mediterranean-sea-ur.mp4](videos/20-mediterranean-sea-ur.mp4) | Mediterranean Sea | بحیرہ روم |
+| 21 | English | [videos/21-great-rift-valley-en.mp4](videos/21-great-rift-valley-en.mp4) | Great Rift Valley | عظیم ریفٹ ویلی |
+| 22 | Urdu | [videos/22-kalahari-desert-ur.mp4](videos/22-kalahari-desert-ur.mp4) | Kalahari Desert | کالاہاری صحرا |
+| 23 | English | [videos/23-congo-basin-en.mp4](videos/23-congo-basin-en.mp4) | Congo Basin | کانگو کا طاس |
+| 24 | Urdu | [videos/24-the-alps-ur.mp4](videos/24-the-alps-ur.mp4) | The Alps | الپس |
+| 25 | English | [videos/25-danube-river-en.mp4](videos/25-danube-river-en.mp4) | Danube River | دریائے ڈینیوب |
 
 ## Credits and licences
 
@@ -220,6 +226,60 @@ Pitteri, Giovanni Marco, licence Public domain.
 - Photo: [Mount Everest and surroundings, Himalayas, China, Nepal - 22 January 2024 (53495035256).jpg](https://commons.wikimedia.org/wiki/File:Mount_Everest_and_surroundings,_Himalayas,_China,_Nepal_-_22_January_2024_(53495035256).jpg), by Pierre Markuse, licence CC BY 2.0.
 - Clip: [Mount-everest-orbit.webm](https://commons.wikimedia.org/wiki/File:Mount-everest-orbit.webm), by Upabjojr, licence CC BY-SA 4.0.
 - Clip: [EVEREST.webm](https://commons.wikimedia.org/wiki/File:EVEREST.webm), by Sgascoin, licence CC BY-SA 4.0.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 20. Mediterranean Sea (Urdu)
+
+- Photo: [Lloret de Mar - Camí a Cala Banys - Mediterranean Sea Coast of Costa Brava 03.jpg](https://commons.wikimedia.org/wiki/File:Lloret_de_Mar_-_Cam%C3%AD_a_Cala_Banys_-_Mediterranean_Sea_Coast_of_Costa_Brava_03.jpg), by Txllxt TxllxT, licence CC BY-SA 4.0.
+- Photo: [Lloret de Mar - Camí a Cala Banys - Mediterranean Sea Coast of Costa Brava 02.jpg](https://commons.wikimedia.org/wiki/File:Lloret_de_Mar_-_Cam%C3%AD_a_Cala_Banys_-_Mediterranean_Sea_Coast_of_Costa_Brava_02.jpg), by Txllxt TxllxT, licence CC BY-SA 4.0.
+- Clip: [Night views over the Mediterranean Sea.ogv](https://commons.wikimedia.org/wiki/File:Night_views_over_the_Mediterranean_Sea.ogv), by ISS Expedition 29 crew, licence Public domain.
+- Clip: [Sahara Dust Blown Over the Eastern Mediterranean Sea (CIRA 2024-05-10 - labels).webm](https://commons.wikimedia.org/wiki/File:Sahara_Dust_Blown_Over_the_Eastern_Mediterranean_Sea_(CIRA_2024-05-10_-_labels).webm), by JPSS imagery: CSU/CIRA & NOAA/NESDIS, licence Public domain.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 21. Great Rift Valley (English)
+
+- Photo: [Cool lava in Africa's Great Rift Valley.jpg](https://commons.wikimedia.org/wiki/File:Cool_lava_in_Africa%27s_Great_Rift_Valley.jpg), by Envisat satellite, licence CC BY-SA 3.0 igo.
+- Photo: [The Great Rift Valley View Point - 2015-03-09 (181091553).jpg](https://commons.wikimedia.org/wiki/File:The_Great_Rift_Valley_View_Point_-_2015-03-09_(181091553).jpg), by Daniel Aufgang, licence CC BY 3.0.
+- Photo: [View northeast into Great Rift Valley from Subukia lookout, Kenya.jpg](https://commons.wikimedia.org/wiki/File:View_northeast_into_Great_Rift_Valley_from_Subukia_lookout,_Kenya.jpg), by Daniel Case, licence CC BY-SA 4.0.
+- Photo: [View southwest into Great Rift Valley from Subukia overlook, Kenya.jpg](https://commons.wikimedia.org/wiki/File:View_southwest_into_Great_Rift_Valley_from_Subukia_overlook,_Kenya.jpg), by Daniel Case, licence CC BY-SA 4.0.
+- Clip: [Driving past the Mai Mahiu Viewpoint of the Great Rift Valley, Kenya.webm](https://commons.wikimedia.org/wiki/File:Driving_past_the_Mai_Mahiu_Viewpoint_of_the_Great_Rift_Valley,_Kenya.webm), by Lebu Ayiga, licence CC BY 4.0.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 22. Kalahari Desert (Urdu)
+
+- Photo: [Kalahari PICT0036.JPG](https://commons.wikimedia.org/wiki/File:Kalahari_PICT0036.JPG), by Winfried Bruenken (Amrum), licence CC BY-SA 2.5.
+- Photo: [Kalahari desert, Kalahari, Northern Cape, South Africa (19920041014).jpg](https://commons.wikimedia.org/wiki/File:Kalahari_desert,_Kalahari,_Northern_Cape,_South_Africa_(19920041014).jpg), by South African Tourism from South Africa, licence CC BY 2.0.
+- Photo: [Kalahari desert, Kalahari, Northern Cape, South Africa (19918362533).jpg](https://commons.wikimedia.org/wiki/File:Kalahari_desert,_Kalahari,_Northern_Cape,_South_Africa_(19918362533).jpg), by South African Tourism from South Africa, licence CC BY 2.0.
+- Photo: [Kalahari desert, Kalahari, Northern Cape, South Africa (20538810045).jpg](https://commons.wikimedia.org/wiki/File:Kalahari_desert,_Kalahari,_Northern_Cape,_South_Africa_(20538810045).jpg), by South African Tourism from South Africa, licence CC BY 2.0.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 23. Congo Basin (English)
+
+- Photo: [Paysage du bassin du Congo.jpg](https://commons.wikimedia.org/wiki/File:Paysage_du_bassin_du_Congo.jpg), by Fiston bamela, licence CC0.
+- Photo: [Semuliki National Park Vegetation.jpg](https://commons.wikimedia.org/wiki/File:Semuliki_National_Park_Vegetation.jpg), by Timothy Akolamazima, licence CC BY-SA 4.0.
+- Photo: [Semuliki Forest Trail.jpg](https://commons.wikimedia.org/wiki/File:Semuliki_Forest_Trail.jpg), by Timothy Akolamazima, licence CC BY-SA 4.0.
+- Photo: [Path Through Semuliki.jpg](https://commons.wikimedia.org/wiki/File:Path_Through_Semuliki.jpg), by Timothy Akolamazima, licence CC BY-SA 4.0.
+- Clip: [Petit basin du poisson.webm](https://commons.wikimedia.org/wiki/File:Petit_basin_du_poisson.webm), by Yannick Ikombe, licence CC0.
+- Clip: [SMAP mission - Soil moisture of the arctic region between 2 april 2015 and 22 february 2021.ogg](https://commons.wikimedia.org/wiki/File:SMAP_mission_-_Soil_moisture_of_the_arctic_region_between_2_april_2015_and_22_february_2021.ogg), by NASA - JPL, licence Public domain.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 24. The Alps (Urdu)
+
+- Photo: [Field, corn, Liechtenstein, Mountains, Alps, Vaduz, sky, clouds, landscape.jpg](https://commons.wikimedia.org/wiki/File:Field,_corn,_Liechtenstein,_Mountains,_Alps,_Vaduz,_sky,_clouds,_landscape.jpg), by Paranoid, licence Public domain.
+- Photo: [Landscape Arnisee-region.JPG](https://commons.wikimedia.org/wiki/File:Landscape_Arnisee-region.JPG), by Simon Koopmann, licence CC BY-SA 2.5.
+- Photo: [002 Wild Alpine Ibex Swiss Alps and Creux du Van Photo by Giles Laurent.jpg](https://commons.wikimedia.org/wiki/File:002_Wild_Alpine_Ibex_Swiss_Alps_and_Creux_du_Van_Photo_by_Giles_Laurent.jpg), by Giles Laurent, licence CC BY-SA 4.0.
+- Photo: [Aurora borealis above Storfjorden and the Lyngen Alps in moonlight, 2012 March.jpg](https://commons.wikimedia.org/wiki/File:Aurora_borealis_above_Storfjorden_and_the_Lyngen_Alps_in_moonlight,_2012_March.jpg), by Ximonic (Simo Räsänen), licence CC BY-SA 3.0.
+- Clip: [Flight over Alps 114129 1.webm](https://commons.wikimedia.org/wiki/File:Flight_over_Alps_114129_1.webm), by Quahadi, licence CC BY-SA 3.0.
+- Clip: [Modelling last glacial cycle ice dynamics in the Alps.ogg](https://commons.wikimedia.org/wiki/File:Modelling_last_glacial_cycle_ice_dynamics_in_the_Alps.ogg), by Julien Seguinot (author), Copernicus Publications (editor), licence CC BY 3.0 de.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 25. Danube River (English)
+
+- Photo: [River cruise ship "Spirit of the Danube", Cultural landscape of Wachau near Dürnstein, Lower Austria.jpg](https://commons.wikimedia.org/wiki/File:River_cruise_ship_%22Spirit_of_the_Danube%22,_Cultural_landscape_of_Wachau_near_D%C3%BCrnstein,_Lower_Austria.jpg), by Naturpuur, licence CC BY-SA 4.0.
+- Photo: [Old Danube P1110427.jpg](https://commons.wikimedia.org/wiki/File:Old_Danube_P1110427.jpg), by SanoAK: Alexander Kürthy, licence CC BY-SA 4.0.
+- Photo: [Confluence of the Danube and Morava rivers in August 2026.jpg](https://commons.wikimedia.org/wiki/File:Confluence_of_the_Danube_and_Morava_rivers_in_August_2026.jpg), by Akkbula, licence CC BY-SA 4.0.
+- Clip: [Portile de fier 1, Danube river, Romania, 2011.06.13.webm](https://commons.wikimedia.org/wiki/File:Portile_de_fier_1,_Danube_river,_Romania,_2011.06.13.webm), by cargokill, licence CC BY 3.0.
+- Clip: [Danube 2025 vs 2026.webm](https://commons.wikimedia.org/wiki/File:Danube_2025_vs_2026.webm), by contains modified Copernicus Sentinel data (2025/26), processed by the European Space Agency, licence CC BY-SA 3.0 igo.
 - Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
 
 ## Licence of this project
