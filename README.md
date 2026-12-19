@@ -73,6 +73,7 @@ Fifty short geography videos made from real photos and clips from open-licence s
 | 44 | Urdu | [videos/44-volga-river-ur.mp4](videos/44-volga-river-ur.mp4) | Volga River | دریائے والگا |
 | 45 | English | [videos/45-ural-mountains-en.mp4](videos/45-ural-mountains-en.mp4) | Ural Mountains | یورال پہاڑ |
 | 46 | Urdu | [videos/46-siberian-taiga-ur.mp4](videos/46-siberian-taiga-ur.mp4) | Siberian Taiga | سائبیریا کا تائیگا |
+| 47 | English | [videos/47-pantanal-en.mp4](videos/47-pantanal-en.mp4) | Pantanal | پانٹانال |
 
 ## Credits and licences
 
@@ -490,6 +491,15 @@ Pitteri, Giovanni Marco, licence Public domain.
 - Photo: [Lake Baikal, Siberian mixed taiga forest, Siberia, Russia.jpg](https://commons.wikimedia.org/wiki/File:Lake_Baikal,_Siberian_mixed_taiga_forest,_Siberia,_Russia.jpg), by Vyacheslav Argenberg, licence CC BY 4.0.
 - Photo: [Lake Baikal, Siberian taiga forest, Siberia, Russia.jpg](https://commons.wikimedia.org/wiki/File:Lake_Baikal,_Siberian_taiga_forest,_Siberia,_Russia.jpg), by Vyacheslav Argenberg, licence CC BY 4.0.
 - Photo: [Ergaki, Forest clearing in taiga, Sayan Mountains, Siberia, Russia.jpg](https://commons.wikimedia.org/wiki/File:Ergaki,_Forest_clearing_in_taiga,_Sayan_Mountains,_Siberia,_Russia.jpg), by Vyacheslav Argenberg, licence CC BY 4.0.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 47. Pantanal (English)
+
+- Photo: [Pantanal-MS.jpg](https://commons.wikimedia.org/wiki/File:Pantanal-MS.jpg), by Adriane Rado, licence CC BY-SA 4.0.
+- Photo: [Fires in Brazil's Pantanal (MODIS).jpg](https://commons.wikimedia.org/wiki/File:Fires_in_Brazil%27s_Pantanal_(MODIS).jpg), by MODIS Land Rapid Response Team, NASA GSFC, licence Public domain.
+- Photo: [Cambara (Vochysia divergens Pohl) tree with Tuiuiu (Jabiru mycteria) nest in RPPN Sesc Pantanal.jpg](https://commons.wikimedia.org/wiki/File:Cambara_(Vochysia_divergens_Pohl)_tree_with_Tuiuiu_(Jabiru_mycteria)_nest_in_RPPN_Sesc_Pantanal.jpg), by Gabyschuck, licence CC BY-SA 4.0.
+- Clip: [Pteronura brasiliensis in Southern Pantanal, Brazil, 24-07-2025.webm](https://commons.wikimedia.org/wiki/File:Pteronura_brasiliensis_in_Southern_Pantanal,_Brazil,_24-07-2025.webm), by Jcornelius, licence CC BY-SA 4.0.
+- Clip: [Jabiru mycteria in Southern Pantanal, Brazil, 24-07-2025.webm](https://commons.wikimedia.org/wiki/File:Jabiru_mycteria_in_Southern_Pantanal,_Brazil,_24-07-2025.webm), by Jcornelius, licence CC BY-SA 4.0.
 - Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
 
 ## Licence of this project
