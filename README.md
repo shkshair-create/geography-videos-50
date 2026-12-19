@@ -67,6 +67,7 @@ Fifty short geography videos made from real photos and clips from open-licence s
 | 38 | Urdu | [videos/38-rub-al-khali-ur.mp4](videos/38-rub-al-khali-ur.mp4) | Rub al Khali | ربع الخالی |
 | 39 | English | [videos/39-tigris-euphrates-en.mp4](videos/39-tigris-euphrates-en.mp4) | Tigris and Euphrates | دجلہ اور فرات |
 | 40 | Urdu | [videos/40-caspian-sea-ur.mp4](videos/40-caspian-sea-ur.mp4) | Caspian Sea | بحیرہ کیسپین |
+| 41 | English | [videos/41-iranian-plateau-en.mp4](videos/41-iranian-plateau-en.mp4) | Iranian Plateau | ایرانی سطح مرتفع |
 
 ## Credits and licences
 
@@ -434,6 +435,13 @@ Pitteri, Giovanni Marco, licence Public domain.
 - Photo: [Asie ASIA Geography Places landmarks etc - Public domain book illustration from French encyclopedia Larousse du XXème siècle 1932.jpg](https://commons.wikimedia.org/wiki/File:Asie_ASIA_Geography_Places_landmarks_etc_-_Public_domain_book_illustration_from_French_encyclopedia_Larousse_du_XX%C3%A8me_si%C3%A8cle_1932.jpg), by EN NOIR & BLANC, licence CC0.
 - Clip: [Массированный удар высокоточным оружием по объектам ИГИЛ в Сирии из акватории Каспийского моря.ogv](https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%81%D1%81%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9_%D1%83%D0%B4%D0%B0%D1%80_%D0%B2%D1%8B%D1%81%D0%BE%D0%BA%D0%BE%D1%82%D0%BE%D1%87%D0%BD%D1%8B%D0%BC_%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5%D0%BC_%D0%BF%D0%BE_%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%B0%D0%BC_%D0%98%D0%93%D0%98%D0%9B_%D0%B2_%D0%A1%D0%B8%D1%80%D0%B8%D0%B8_%D0%B8%D0%B7_%D0%B0%D0%BA%D0%B2%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%B8_%D0%9A%D0%B0%D1%81%D0%BF%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BC%D0%BE%D1%80%D1%8F.ogv), by Russian Ministry of Defence, licence CC BY 4.0.
 - Clip: [President Obama mentioned the term "Persian Gulf'".ogv](https://commons.wikimedia.org/wiki/File:President_Obama_mentioned_the_term_%22Persian_Gulf%27%22.ogv), by President Obama’s Nowruz Message to the Iranian People (English) at WH.gov. President Obama used the name "Persian gulf', licence Public domain.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 41. Iranian Plateau (English)
+
+- Photo: [Persian Plateau Scenery - Western Iran - 02 (7423452538).jpg](https://commons.wikimedia.org/wiki/File:Persian_Plateau_Scenery_-_Western_Iran_-_02_(7423452538).jpg), by Adam Jones from Kelowna, BC, Canada, licence CC BY-SA 2.0.
+- Photo: [Feldspar mine in Bidakhvid Yazd Iran 01.jpg](https://commons.wikimedia.org/wiki/File:Feldspar_mine_in_Bidakhvid_Yazd_Iran_01.jpg), by Z110, licence CC BY-SA 4.0.
+- Photo: [قلل مرتفع منطقه بیداخوید.jpg](https://commons.wikimedia.org/wiki/File:%D9%82%D9%84%D9%84_%D9%85%D8%B1%D8%AA%D9%81%D8%B9_%D9%85%D9%86%D8%B7%D9%82%D9%87_%D8%A8%DB%8C%D8%AF%D8%A7%D8%AE%D9%88%DB%8C%D8%AF.jpg), by Z110, licence CC BY-SA 4.0.
 - Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
 
 ## Licence of this project
