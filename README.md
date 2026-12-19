@@ -38,6 +38,8 @@ Fifty short geography videos made from real photos and clips from open-licence s
 | 09 | English | [videos/09-hindu-kush-en.mp4](videos/09-hindu-kush-en.mp4) | Hindu Kush | ہندوکش |
 | 10 | Urdu | [videos/10-deccan-plateau-ur.mp4](videos/10-deccan-plateau-ur.mp4) | Deccan Plateau | دکن کا سطح مرتفع |
 | 11 | English | [videos/11-western-ghats-en.mp4](videos/11-western-ghats-en.mp4) | Western Ghats | مغربی گھاٹ |
+| 12 | Urdu | [videos/12-sundarbans-ur.mp4](videos/12-sundarbans-ur.mp4) | The Sundarbans | سندربن |
+| 13 | English | [videos/13-rann-of-kutch-en.mp4](videos/13-rann-of-kutch-en.mp4) | Rann of Kutch | رن آف کچھ |
 
 ## Credits and licences
 
@@ -112,7 +114,7 @@ Derivative work:  UnpetitproleX, licence CC BY-SA 4.0.
 - Photo: [Western Karakorams Aerial View.jpg](https://commons.wikimedia.org/wiki/File:Western_Karakorams_Aerial_View.jpg), by Moiz Ismaili, licence CC BY-SA 4.0.
 - Photo: [3 highest ranges.JPG](https://commons.wikimedia.org/wiki/File:3_highest_ranges.JPG), by Adilriaz786, licence CC BY-SA 4.0.
 - Photo: [Landscape of world three highest mountain junction point.jpg](https://commons.wikimedia.org/wiki/File:Landscape_of_world_three_highest_mountain_junction_point.jpg), by Awais Qarni Rajput, licence CC BY-SA 4.0.
-- Photo: [BraldoValley.jpg](https://commons.wikimedia.org/wiki/File:BraldoValley.jpg), by MehdiShahid, licence CC BY-SA 4.0.
+- Photo: [Moonscape, Lunar landscape, Lamayuru, Ladakh, India.jpg](https://commons.wikimedia.org/wiki/File:Moonscape,_Lunar_landscape,_Lamayuru,_Ladakh,_India.jpg), by Vyacheslav Argenberg, licence CC BY 4.0.
 - Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
 
 ### 09. Hindu Kush (English)
@@ -142,6 +144,23 @@ Derivative work:  UnpetitproleX, licence CC BY-SA 4.0.
 - Clip: [Wayanad Rescue Operation-07 July 2024.webm](https://commons.wikimedia.org/wiki/File:Wayanad_Rescue_Operation-07_July_2024.webm), by Makks2010, licence CC0.
 - Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
 
+### 12. The Sundarbans (Urdu)
+
+- Photo: [Sundarban Landscape during monsoon 17.jpg](https://commons.wikimedia.org/wiki/File:Sundarban_Landscape_during_monsoon_17.jpg), by Kingshuk Mondal, licence CC BY 4.0.
+- Photo: [The Sundarban Landscape as seen from Boat.jpg](https://commons.wikimedia.org/wiki/File:The_Sundarban_Landscape_as_seen_from_Boat.jpg), by Kingshuk Mondal, licence CC BY 4.0.
+- Photo: [Sundarban Landscape during monsoon 19.jpg](https://commons.wikimedia.org/wiki/File:Sundarban_Landscape_during_monsoon_19.jpg), by Kingshuk Mondal, licence CC BY 4.0.
+- Photo: [Sundarban Landscape during monsoon 14.jpg](https://commons.wikimedia.org/wiki/File:Sundarban_Landscape_during_monsoon_14.jpg), by Kingshuk Mondal, licence CC BY 4.0.
+- Clip: [Kochikhali point, Sundarbans.webm](https://commons.wikimedia.org/wiki/File:Kochikhali_point,_Sundarbans.webm), by Yahya, licence CC BY-SA 4.0.
+- Clip: [খুলনাগামী সুন্দরবন এক্সপ্রেস পোড়াদহ জংশন ছেঁড়ে যাচ্ছে.webm](https://commons.wikimedia.org/wiki/File:%E0%A6%96%E0%A7%81%E0%A6%B2%E0%A6%A8%E0%A6%BE%E0%A6%97%E0%A6%BE%E0%A6%AE%E0%A7%80_%E0%A6%B8%E0%A7%81%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0%E0%A6%AC%E0%A6%A8_%E0%A6%8F%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B8_%E0%A6%AA%E0%A7%8B%E0%A6%A1%E0%A6%BC%E0%A6%BE%E0%A6%A6%E0%A6%B9_%E0%A6%9C%E0%A6%82%E0%A6%B6%E0%A6%A8_%E0%A6%9B%E0%A7%87%E0%A6%81%E0%A6%A1%E0%A6%BC%E0%A7%87_%E0%A6%AF%E0%A6%BE%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A7%87.webm), by মোঃ সাকিবুল হাসান, licence CC BY-SA 4.0.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 13. Rann of Kutch (English)
+
+- Photo: [White Rann of Kutch - Landscape.jpeg](https://commons.wikimedia.org/wiki/File:White_Rann_of_Kutch_-_Landscape.jpeg), by Manojkhurana, licence CC BY-SA 3.0.
+- Photo: [Little rann of kutch landscape.JPG](https://commons.wikimedia.org/wiki/File:Little_rann_of_kutch_landscape.JPG), by chinmayi s k, licence CC BY-SA 4.0.
+- Photo: [Steppe Eagle from Little Rann of Kutch, Gujarat.jpg](https://commons.wikimedia.org/wiki/File:Steppe_Eagle_from_Little_Rann_of_Kutch,_Gujarat.jpg), by Gannu03, licence CC BY-SA 4.0.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
 ## Licence of this project
 
-The videos, scripts and this README are shared for learning and viewing. Each photo and clip keeps its own licence, listed above. Please keep the credits when you share any video.
+The scripts and this README were written for this project. Each photo and clip keeps its own licence, listed above. No separate licence has been chosen for the videos as a whole. Please keep the credits when you share any video.
