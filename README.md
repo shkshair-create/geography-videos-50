@@ -56,6 +56,10 @@ Fifty short geography videos made from real photos and clips from open-licence s
 | 27 | English | [videos/27-gobi-desert-en.mp4](videos/27-gobi-desert-en.mp4) | Gobi Desert | گوبی صحرا |
 | 28 | Urdu | [videos/28-lake-baikal-ur.mp4](videos/28-lake-baikal-ur.mp4) | Lake Baikal | جھیل بائیکال |
 | 29 | English | [videos/29-tibetan-plateau-en.mp4](videos/29-tibetan-plateau-en.mp4) | Tibetan Plateau | تبتی سطح مرتفع |
+| 30 | Urdu | [videos/30-yangtze-river-ur.mp4](videos/30-yangtze-river-ur.mp4) | Yangtze River | دریائے یانگتسی |
+| 31 | English | [videos/31-mekong-river-en.mp4](videos/31-mekong-river-en.mp4) | Mekong River | دریائے میکانگ |
+| 32 | Urdu | [videos/32-great-barrier-reef-ur.mp4](videos/32-great-barrier-reef-ur.mp4) | Great Barrier Reef | گریٹ بیرئیر ریف |
+| 33 | English | [videos/33-great-dividing-range-en.mp4](videos/33-great-dividing-range-en.mp4) | Great Dividing Range | گریٹ ڈیوائیڈنگ رینج |
 
 ## Credits and licences
 
@@ -324,6 +328,43 @@ Pitteri, Giovanni Marco, licence Public domain.
 - Photo: [Tibetan Plateau (MODIS 2020-09-20).jpg](https://commons.wikimedia.org/wiki/File:Tibetan_Plateau_(MODIS_2020-09-20).jpg), by MODIS Land Rapid Response Team, NASA GSFC, licence Public domain.
 - Clip: [Aerosol Accumulation Over The Tibetan Plateau And Himalayan Foothills.ogv](https://commons.wikimedia.org/wiki/File:Aerosol_Accumulation_Over_The_Tibetan_Plateau_And_Himalayan_Foothills.ogv), by NASA/Sally Bensusen, licence Public domain.
 - Clip: [Urban Sprawl in Beijing, China.ogv](https://commons.wikimedia.org/wiki/File:Urban_Sprawl_in_Beijing,_China.ogv), by NASA/Goddard Space Flight Center, licence Public domain.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 30. Yangtze River (Urdu)
+
+- Photo: ["Yangtze River" by Li Qun 1979.jpg](https://commons.wikimedia.org/wiki/File:%22Yangtze_River%22_by_Li_Qun_1979.jpg), by Li Qun, licence CC BY-SA 4.0.
+- Photo: [Chinese skipper, Yangtze river, China. Wellcome L0031020.jpg](https://commons.wikimedia.org/wiki/File:Chinese_skipper,_Yangtze_river,_China._Wellcome_L0031020.jpg), by unknown author, licence CC BY 4.0.
+- Photo: [Anonymous-Ten Thousand Miles of the Yangtze River.jpg](https://commons.wikimedia.org/wiki/File:Anonymous-Ten_Thousand_Miles_of_the_Yangtze_River.jpg), by Xia Gui, licence Public domain.
+- Photo: [Farmers of forty centuries - Landscape of rice fields in China.jpg](https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Landscape_of_rice_fields_in_China.jpg), by Unknown photographerUnknown photographer, licence Public domain.
+- Clip: [1937 Yangtze Gorges VP8.webm](https://commons.wikimedia.org/wiki/File:1937_Yangtze_Gorges_VP8.webm), by John Kees, licence CC BY-SA 3.0.
+- Clip: [Jiangyin Yangtze River Ferries.webm](https://commons.wikimedia.org/wiki/File:Jiangyin_Yangtze_River_Ferries.webm), by Franklin Rainier, licence CC BY-SA 4.0.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 31. Mekong River (English)
+
+- Photo: [Landscape with stormy clouds and a pirogue on the Mekong at golden hour in Si Phan Don.jpg](https://commons.wikimedia.org/wiki/File:Landscape_with_stormy_clouds_and_a_pirogue_on_the_Mekong_at_golden_hour_in_Si_Phan_Don.jpg), by Basile Morin, licence CC BY-SA 4.0.
+- Photo: [Mountains Mekong river and dwellings seen from Mount Phou Si at dusk in Luang Prabang Laos.jpg](https://commons.wikimedia.org/wiki/File:Mountains_Mekong_river_and_dwellings_seen_from_Mount_Phou_Si_at_dusk_in_Luang_Prabang_Laos.jpg), by Basile Morin, licence CC BY-SA 4.0.
+- Photo: [Pirogue running from the Nam Khan river to the Mekong a sunny day in Luang Prabang Laos.jpg](https://commons.wikimedia.org/wiki/File:Pirogue_running_from_the_Nam_Khan_river_to_the_Mekong_a_sunny_day_in_Luang_Prabang_Laos.jpg), by Basile Morin, licence CC BY-SA 4.0.
+- Photo: [Pirogue running on the Mekong at sunset with pink clouds in Don Det Laos.jpg](https://commons.wikimedia.org/wiki/File:Pirogue_running_on_the_Mekong_at_sunset_with_pink_clouds_in_Don_Det_Laos.jpg), by Basile Morin, licence CC BY-SA 4.0.
+- Clip: [China launches Gen-4 law enforcement vessels for Mekong River joint patrols.webm](https://commons.wikimedia.org/wiki/File:China_launches_Gen-4_law_enforcement_vessels_for_Mekong_River_joint_patrols.webm), by 中国新闻社, licence CC BY 3.0.
+- Clip: [Kratie.- les dauphins de l'Irrawaddy.webm](https://commons.wikimedia.org/wiki/File:Kratie.-_les_dauphins_de_l%27Irrawaddy.webm), by Pierre André, licence CC BY-SA 4.0.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 32. Great Barrier Reef (Urdu)
+
+- Photo: [Great Barrier Reef, Australia - Flickr - NASA Goddard Photo and Video.jpg](https://commons.wikimedia.org/wiki/File:Great_Barrier_Reef,_Australia_-_Flickr_-_NASA_Goddard_Photo_and_Video.jpg), by NASA Goddard Space Flight Center from Greenbelt, MD, USA, licence Public domain.
+- Photo: [Parts of the Great Barrier Reef, East of Mackay, Queensland, Australia (52619183368).jpg](https://commons.wikimedia.org/wiki/File:Parts_of_the_Great_Barrier_Reef,_East_of_Mackay,_Queensland,_Australia_(52619183368).jpg), by SentinelHub, licence CC BY 2.0.
+- Photo: [For a Different Holiday, Great Barrier Reef.jpg](https://commons.wikimedia.org/wiki/File:For_a_Different_Holiday,_Great_Barrier_Reef.jpg), by Queensland State Archives, licence Public domain.
+- Photo: [Dunk, the Romantic Isle, Great Barrier Reef, Australia, c.1930s.jpg](https://commons.wikimedia.org/wiki/File:Dunk,_the_Romantic_Isle,_Great_Barrier_Reef,_Australia,_c.1930s.jpg), by Queensland State Archives, licence CC BY-SA 4.0.
+- Clip: [A series of stills from Davies Reef, Great Barrier Reef (1st July - 31st July 2011).webm](https://commons.wikimedia.org/wiki/File:A_series_of_stills_from_Davies_Reef,_Great_Barrier_Reef_(1st_July_-_31st_July_2011).webm), by Australian Institute of Marine Science, licence CC BY 3.0.
+- Clip: [Davies Reef (GBR) Underwater Camera 18 Month Time Lapse in 30 sec.webm](https://commons.wikimedia.org/wiki/File:Davies_Reef_(GBR)_Underwater_Camera_18_Month_Time_Lapse_in_30_sec.webm), by Australian Institute of Marine Science, licence CC BY 3.0.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 33. Great Dividing Range (English)
+
+- Photo: [Australian Jews by SA1.jpg](https://commons.wikimedia.org/wiki/File:Australian_Jews_by_SA1.jpg), by Sergey Kondrashov, licence CC BY-SA 4.0.
+- Photo: [FMIB 36625 Map of Broken Bay, Including Pitt and Brisbane Waters.jpeg](https://commons.wikimedia.org/wiki/File:FMIB_36625_Map_of_Broken_Bay,_Including_Pitt_and_Brisbane_Waters.jpeg), by Lindsay G. Thompson, licence Public domain.
+- Clip: [Arianespace TV - VS21 Succesful Mission.webm](https://commons.wikimedia.org/wiki/File:Arianespace_TV_-_VS21_Succesful_Mission.webm), by Arianespace, licence CC BY 3.0.
 - Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
 
 ## Licence of this project
