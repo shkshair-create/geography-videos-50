@@ -64,6 +64,9 @@ Fifty short geography videos made from real photos and clips from open-licence s
 | 35 | English | [videos/35-atlas-mountains-en.mp4](videos/35-atlas-mountains-en.mp4) | Atlas Mountains | اٹلس پہاڑ |
 | 36 | Urdu | [videos/36-zambezi-river-ur.mp4](videos/36-zambezi-river-ur.mp4) | Zambezi River | دریائے زیمبیزی |
 | 37 | English | [videos/37-sahel-en.mp4](videos/37-sahel-en.mp4) | The Sahel | الساحل |
+| 38 | Urdu | [videos/38-rub-al-khali-ur.mp4](videos/38-rub-al-khali-ur.mp4) | Rub al Khali | ربع الخالی |
+| 39 | English | [videos/39-tigris-euphrates-en.mp4](videos/39-tigris-euphrates-en.mp4) | Tigris and Euphrates | دجلہ اور فرات |
+| 40 | Urdu | [videos/40-caspian-sea-ur.mp4](videos/40-caspian-sea-ur.mp4) | Caspian Sea | بحیرہ کیسپین |
 
 ## Credits and licences
 
@@ -406,6 +409,31 @@ Pitteri, Giovanni Marco, licence Public domain.
 - Photo: [Rainy Season Floods in the Sahel (15374).jpg](https://commons.wikimedia.org/wiki/File:Rainy_Season_Floods_in_the_Sahel_(15374).jpg), by NASA images created by Jesse Allen, Earth Observatory, using data obtained from the MODIS Rapid Response team., licence Public domain.
 - Clip: [Video of Talat Bouazza Sahel Beach - Mimid Resort - November 2023.webm](https://commons.wikimedia.org/wiki/File:Video_of_Talat_Bouazza_Sahel_Beach_-_Mimid_Resort_-_November_2023.webm), by Anass Sedrati, licence CC BY-SA 4.0.
 - Clip: [Responding to the COVID-19 Pandemic Amid Multi-layered Crises in the Sahel.webm](https://commons.wikimedia.org/wiki/File:Responding_to_the_COVID-19_Pandemic_Amid_Multi-layered_Crises_in_the_Sahel.webm), by IOM - UN Migration, licence CC BY 3.0.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 38. Rub al Khali (Urdu)
+
+- Photo: [Sunset sky in the Rub Al Khali desert.jpg](https://commons.wikimedia.org/wiki/File:Sunset_sky_in_the_Rub_Al_Khali_desert.jpg), by Srk60, licence CC BY-SA 4.0.
+- Photo: [The snake keeper.jpg](https://commons.wikimedia.org/wiki/File:The_snake_keeper.jpg), by Akyriaz, licence CC BY-SA 4.0.
+- Photo: [Oman (MODIS 2017-10-05).jpg](https://commons.wikimedia.org/wiki/File:Oman_(MODIS_2017-10-05).jpg), by Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC, licence Public domain.
+- Photo: [Dust over the Red Sea (MODIS 2018-05-13).jpg](https://commons.wikimedia.org/wiki/File:Dust_over_the_Red_Sea_(MODIS_2018-05-13).jpg), by Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC, licence Public domain.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 39. Tigris and Euphrates (English)
+
+- Photo: [Basra. Hospital Ships - situated at the head of the Shatt-el-arab. the junction of the Euphrates and Tigris. Art.IWMART1846.jpg](https://commons.wikimedia.org/wiki/File:Basra._Hospital_Ships_-_situated_at_the_head_of_the_Shatt-el-arab._the_junction_of_the_Euphrates_and_Tigris._Art.IWMART1846.jpg), by Donald Maxwell, licence Public domain.
+- Photo: [Wrecks in the Shatt-el-arab - sunk by the Turks to block the channel. the Shatt-el-arab is the principal stream of the delta of the Euphrates and Tigris after their junction. Art.IWMART1836.jpg](https://commons.wikimedia.org/wiki/File:Wrecks_in_the_Shatt-el-arab_-_sunk_by_the_Turks_to_block_the_channel._the_Shatt-el-arab_is_the_principal_stream_of_the_delta_of_the_Euphrates_and_Tigris_after_their_junction._Art.IWMART1836.jpg), by Donald Maxwell, licence Public domain.
+- Photo: [Shatt al-Basra.jpg](https://commons.wikimedia.org/wiki/File:Shatt_al-Basra.jpg), by Mohammed Abdul Hussein, licence CC BY-SA 4.0.
+- Photo: [Versuch einer Übersicht der Packetboot- und Dampfschiff-Fahrt-Verbindungen des Europäischen Continentes mit seinen nächsten (IA dr versuch-einer-bersicht-der-packetboot-und-dampfschiff-fahrt-verbindungen-10504000).jpg](https://commons.wikimedia.org/wiki/File:Versuch_einer_%C3%9Cbersicht_der_Packetboot-_und_Dampfschiff-Fahrt-Verbindungen_des_Europ%C3%A4ischen_Continentes_mit_seinen_n%C3%A4chsten_(IA_dr_versuch-einer-bersicht-der-packetboot-und-dampfschiff-fahrt-verbindungen-10504000).jpg), by Raffelsperger, Franz, 1793-1861, licence Public domain.
+- Clip: [Die Gründung Bagdads im 8. Jahrhundert (CC BY-SA 4.0).webm](https://commons.wikimedia.org/wiki/File:Die_Gr%C3%BCndung_Bagdads_im_8._Jahrhundert_(CC_BY-SA_4.0).webm), by ZDF/Terra X/Gruppe 5/Faber Courtial, Susanne Utzt, Sahar Eslah, Martin Carazo Mendez/ Martin Christ, Marc Riemer, Joachi, licence CC BY-SA 4.0.
+- Clip: [Freshwater Losses In The Middle East.ogv](https://commons.wikimedia.org/wiki/File:Freshwater_Losses_In_The_Middle_East.ogv), by NASA/Goddard Space Flight Center, licence Public domain.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 40. Caspian Sea (Urdu)
+
+- Photo: [Asie ASIA Geography Places landmarks etc - Public domain book illustration from French encyclopedia Larousse du XXème siècle 1932.jpg](https://commons.wikimedia.org/wiki/File:Asie_ASIA_Geography_Places_landmarks_etc_-_Public_domain_book_illustration_from_French_encyclopedia_Larousse_du_XX%C3%A8me_si%C3%A8cle_1932.jpg), by EN NOIR & BLANC, licence CC0.
+- Clip: [Массированный удар высокоточным оружием по объектам ИГИЛ в Сирии из акватории Каспийского моря.ogv](https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%81%D1%81%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9_%D1%83%D0%B4%D0%B0%D1%80_%D0%B2%D1%8B%D1%81%D0%BE%D0%BA%D0%BE%D1%82%D0%BE%D1%87%D0%BD%D1%8B%D0%BC_%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D0%B5%D0%BC_%D0%BF%D0%BE_%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%B0%D0%BC_%D0%98%D0%93%D0%98%D0%9B_%D0%B2_%D0%A1%D0%B8%D1%80%D0%B8%D0%B8_%D0%B8%D0%B7_%D0%B0%D0%BA%D0%B2%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%B8_%D0%9A%D0%B0%D1%81%D0%BF%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BC%D0%BE%D1%80%D1%8F.ogv), by Russian Ministry of Defence, licence CC BY 4.0.
+- Clip: [President Obama mentioned the term "Persian Gulf'".ogv](https://commons.wikimedia.org/wiki/File:President_Obama_mentioned_the_term_%22Persian_Gulf%27%22.ogv), by President Obama’s Nowruz Message to the Iranian People (English) at WH.gov. President Obama used the name "Persian gulf', licence Public domain.
 - Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
 
 ## Licence of this project
