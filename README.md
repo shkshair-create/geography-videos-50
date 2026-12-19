@@ -40,6 +40,12 @@ Fifty short geography videos made from real photos and clips from open-licence s
 | 11 | English | [videos/11-western-ghats-en.mp4](videos/11-western-ghats-en.mp4) | Western Ghats | مغربی گھاٹ |
 | 12 | Urdu | [videos/12-sundarbans-ur.mp4](videos/12-sundarbans-ur.mp4) | The Sundarbans | سندربن |
 | 13 | English | [videos/13-rann-of-kutch-en.mp4](videos/13-rann-of-kutch-en.mp4) | Rann of Kutch | رن آف کچھ |
+| 14 | Urdu | [videos/14-ladakh-ur.mp4](videos/14-ladakh-ur.mp4) | Ladakh Cold Desert | لداخ کا سرد صحرا |
+| 15 | English | [videos/15-sahara-en.mp4](videos/15-sahara-en.mp4) | Sahara Desert | صحارا کا صحرا |
+| 16 | Urdu | [videos/16-nile-river-ur.mp4](videos/16-nile-river-ur.mp4) | River Nile | دریائے نیل |
+| 17 | English | [videos/17-amazon-river-en.mp4](videos/17-amazon-river-en.mp4) | Amazon River | دریائے ایمازون |
+| 18 | Urdu | [videos/18-andes-mountains-ur.mp4](videos/18-andes-mountains-ur.mp4) | Andes Mountains | اینڈیز کے پہاڑ |
+| 19 | English | [videos/19-mount-everest-en.mp4](videos/19-mount-everest-en.mp4) | Mount Everest | ماؤنٹ ایورسٹ |
 
 ## Credits and licences
 
@@ -159,6 +165,61 @@ Derivative work:  UnpetitproleX, licence CC BY-SA 4.0.
 - Photo: [White Rann of Kutch - Landscape.jpeg](https://commons.wikimedia.org/wiki/File:White_Rann_of_Kutch_-_Landscape.jpeg), by Manojkhurana, licence CC BY-SA 3.0.
 - Photo: [Little rann of kutch landscape.JPG](https://commons.wikimedia.org/wiki/File:Little_rann_of_kutch_landscape.JPG), by chinmayi s k, licence CC BY-SA 4.0.
 - Photo: [Steppe Eagle from Little Rann of Kutch, Gujarat.jpg](https://commons.wikimedia.org/wiki/File:Steppe_Eagle_from_Little_Rann_of_Kutch,_Gujarat.jpg), by Gannu03, licence CC BY-SA 4.0.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 14. Ladakh Cold Desert (Urdu)
+
+- Photo: [Cold desert Nubra Valley Ladakh.jpg](https://commons.wikimedia.org/wiki/File:Cold_desert_Nubra_Valley_Ladakh.jpg), by HiranmoyPAC, licence CC BY-SA 4.0.
+- Photo: [Leh District (48983850297).jpg](https://commons.wikimedia.org/wiki/File:Leh_District_(48983850297).jpg), by Chris Hunkeler from Carlsbad, California, USA, licence CC BY-SA 2.0.
+- Photo: [Leh from Namgyal Tsemo.jpg](https://commons.wikimedia.org/wiki/File:Leh_from_Namgyal_Tsemo.jpg), by Chris Hunkeler, licence CC BY-SA 2.0.
+- Photo: [Ladakh, pangong lake.jpg](https://commons.wikimedia.org/wiki/File:Ladakh,_pangong_lake.jpg), by Swapnil Sakhare, licence CC BY-SA 4.0.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 15. Sahara Desert (English)
+
+- Photo: [Utah Dunes Landscape - West Desert District.jpg](https://commons.wikimedia.org/wiki/File:Utah_Dunes_Landscape_-_West_Desert_District.jpg), by Bureau of Land Management - Utah/Bob Wick, licence Public domain.
+- Photo: [Caravan in the desert.jpg](https://commons.wikimedia.org/wiki/File:Caravan_in_the_desert.jpg), by Sergey Pesterev, licence CC BY-SA 4.0.
+- Photo: [Western Desert, Sahara Desert, Egypt.jpg](https://commons.wikimedia.org/wiki/File:Western_Desert,_Sahara_Desert,_Egypt.jpg), by Vyacheslav Argenberg, licence CC BY 4.0.
+- Photo: [Western Desert, Sahara Desert, Libyan Desert, Egypt.jpg](https://commons.wikimedia.org/wiki/File:Western_Desert,_Sahara_Desert,_Libyan_Desert,_Egypt.jpg), by Vyacheslav Argenberg, licence CC BY 4.0.
+- Clip: [Evening Pass over the Sahara Desert and the Middle East.ogv](https://commons.wikimedia.org/wiki/File:Evening_Pass_over_the_Sahara_Desert_and_the_Middle_East.ogv), by ISS Expedition 29 crew, licence Public domain.
+- Clip: [Dust Plume Cascades Over the Sahara Desert (CIRA 2026-12-17 - labels).webm](https://commons.wikimedia.org/wiki/File:Dust_Plume_Cascades_Over_the_Sahara_Desert_(CIRA_2026-12-17_-_labels).webm), by JPSS imagery: CSU/CIRA & NOAA/NESDIS, licence Public domain.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 16. River Nile (Urdu)
+
+- Photo: [Nile River Landscape, Egypt.jpg](https://commons.wikimedia.org/wiki/File:Nile_River_Landscape,_Egypt.jpg), by Menna.Hassan100, licence CC BY-SA 4.0.
+- Photo: [Nile River Delta (MODIS 2020-06-19).jpg](https://commons.wikimedia.org/wiki/File:Nile_River_Delta_(MODIS_2020-06-19).jpg), by MODIS Land Rapid Response Team, NASA GSFC, licence Public domain.
+- Photo: [Bridge Over Tranquil Waters of River Nile 01.jpg](https://commons.wikimedia.org/wiki/File:Bridge_Over_Tranquil_Waters_of_River_Nile_01.jpg), by Ssemmanda will, licence CC BY-SA 4.0.
+- Photo: [Bridge Over Tranquil Waters of River Nile 02.jpg](https://commons.wikimedia.org/wiki/File:Bridge_Over_Tranquil_Waters_of_River_Nile_02.jpg), by Ssemmanda will, licence CC BY-SA 4.0.
+- Clip: [Nile-River-Cruise.ogv](https://commons.wikimedia.org/wiki/File:Nile-River-Cruise.ogv), by Ian and Wendy Sewell, licence CC BY-SA 3.0.
+- Clip: [Nile River and the Delta During the Day and at Night (CIRA 2025-03-23 - labels).webm](https://commons.wikimedia.org/wiki/File:Nile_River_and_the_Delta_During_the_Day_and_at_Night_(CIRA_2025-03-23_-_labels).webm), by JPSS imagery: CSU/CIRA & NOAA/NESDIS, licence Public domain.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 17. Amazon River (English)
+
+- Photo: [Cloud and Sediment in the Amazon River Delta (MODIS 2022-06-20).jpg](https://commons.wikimedia.org/wiki/File:Cloud_and_Sediment_in_the_Amazon_River_Delta_(MODIS_2022-06-20).jpg), by MODIS Land Rapid Response Team, NASA GSFC, licence Public domain.
+- Photo: [Popcorn Clouds over the Amazon River Delta (MODIS).jpg](https://commons.wikimedia.org/wiki/File:Popcorn_Clouds_over_the_Amazon_River_Delta_(MODIS).jpg), by MODIS Land Rapid Response Team, NASA GSFC, licence Public domain.
+- Photo: [High Water At The Amazon River (110930405).jpeg](https://commons.wikimedia.org/wiki/File:High_Water_At_The_Amazon_River_(110930405).jpeg), by Henry Vagrant, licence CC BY-SA 3.0.
+- Photo: [Fires in the Southeast Amazon (15220).jpg](https://commons.wikimedia.org/wiki/File:Fires_in_the_Southeast_Amazon_(15220).jpg), by NASA image created by Jesse Allen, Earth Observatory, using data obtained from the Goddard Earth Sciences DAAC., licence Public domain.
+- Clip: [Illuminating sun glint on the Amazon River (CIRA 2020-10-15).webm](https://commons.wikimedia.org/wiki/File:Illuminating_sun_glint_on_the_Amazon_River_(CIRA_2020-10-15).webm), by GOES imagery: CSU/CIRA & NOAA, licence Public domain.
+- Clip: [Diurnal evolution of clouds near the mouth of the Amazon River (CIRA 2017-09-28).webm](https://commons.wikimedia.org/wiki/File:Diurnal_evolution_of_clouds_near_the_mouth_of_the_Amazon_River_(CIRA_2017-09-28).webm), by GOES imagery: CSU/CIRA & NOAA, licence Public domain.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 18. Andes Mountains (Urdu)
+
+- Photo: [Il Peru ove si trovano le udienze di Quito, Lima, e Plata. Venezia 1785, Presso Antonio Zatta e Figli. G. Pitteri scr. (to (IA dr il-peru-ove-si-trovano-le-udienze-di-quito-lima-e-plata-venezia-1785-pr-11598245).jpg](https://commons.wikimedia.org/wiki/File:Il_Peru_ove_si_trovano_le_udienze_di_Quito,_Lima,_e_Plata._Venezia_1785,_Presso_Antonio_Zatta_e_Figli._G._Pitteri_scr._(to_(IA_dr_il-peru-ove-si-trovano-le-udienze-di-quito-lima-e-plata-venezia-1785-pr-11598245).jpg), by Zatta, Antonio, active 1757-1797
+Pitteri, Giovanni Marco, licence Public domain.
+- Clip: [Satellite View of the Snowcapped Andes Mountains (CIRA 2026-09-15 - notimelabels).webm](https://commons.wikimedia.org/wiki/File:Satellite_View_of_the_Snowcapped_Andes_Mountains_(CIRA_2026-09-15_-_notimelabels).webm), by JPSS imagery: CSU/CIRA & NOAA/NESDIS, licence Public domain.
+- Clip: [Satellite View of the Snowcapped Andes Mountains (CIRA 2026-09-15 - nolabels).webm](https://commons.wikimedia.org/wiki/File:Satellite_View_of_the_Snowcapped_Andes_Mountains_(CIRA_2026-09-15_-_nolabels).webm), by JPSS imagery: CSU/CIRA & NOAA/NESDIS, licence Public domain.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 19. Mount Everest (English)
+
+- Photo: [Sagarmatha Everest Zone, Nepal, Himalayas.jpg](https://commons.wikimedia.org/wiki/File:Sagarmatha_Everest_Zone,_Nepal,_Himalayas.jpg), by Vyacheslav Argenberg, licence CC BY 4.0.
+- Photo: [Mount Everest 1.jpg](https://commons.wikimedia.org/wiki/File:Mount_Everest_1.jpg), by 钉钉, licence CC BY-SA 4.0.
+- Photo: [Mount Everest and surroundings, Himalayas, China, Nepal - 22 January 2024 (53495035256).jpg](https://commons.wikimedia.org/wiki/File:Mount_Everest_and_surroundings,_Himalayas,_China,_Nepal_-_22_January_2024_(53495035256).jpg), by Pierre Markuse, licence CC BY 2.0.
+- Clip: [Mount-everest-orbit.webm](https://commons.wikimedia.org/wiki/File:Mount-everest-orbit.webm), by Upabjojr, licence CC BY-SA 4.0.
+- Clip: [EVEREST.webm](https://commons.wikimedia.org/wiki/File:EVEREST.webm), by Sgascoin, licence CC BY-SA 4.0.
 - Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
 
 ## Licence of this project
