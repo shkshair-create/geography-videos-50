@@ -74,6 +74,7 @@ Fifty short geography videos made from real photos and clips from open-licence s
 | 45 | English | [videos/45-ural-mountains-en.mp4](videos/45-ural-mountains-en.mp4) | Ural Mountains | یورال پہاڑ |
 | 46 | Urdu | [videos/46-siberian-taiga-ur.mp4](videos/46-siberian-taiga-ur.mp4) | Siberian Taiga | سائبیریا کا تائیگا |
 | 47 | English | [videos/47-pantanal-en.mp4](videos/47-pantanal-en.mp4) | Pantanal | پانٹانال |
+| 48 | Urdu | [videos/48-patagonia-ur.mp4](videos/48-patagonia-ur.mp4) | Patagonia | پیٹاگونیا |
 
 ## Credits and licences
 
@@ -500,6 +501,16 @@ Pitteri, Giovanni Marco, licence Public domain.
 - Photo: [Cambara (Vochysia divergens Pohl) tree with Tuiuiu (Jabiru mycteria) nest in RPPN Sesc Pantanal.jpg](https://commons.wikimedia.org/wiki/File:Cambara_(Vochysia_divergens_Pohl)_tree_with_Tuiuiu_(Jabiru_mycteria)_nest_in_RPPN_Sesc_Pantanal.jpg), by Gabyschuck, licence CC BY-SA 4.0.
 - Clip: [Pteronura brasiliensis in Southern Pantanal, Brazil, 24-07-2025.webm](https://commons.wikimedia.org/wiki/File:Pteronura_brasiliensis_in_Southern_Pantanal,_Brazil,_24-07-2025.webm), by Jcornelius, licence CC BY-SA 4.0.
 - Clip: [Jabiru mycteria in Southern Pantanal, Brazil, 24-07-2025.webm](https://commons.wikimedia.org/wiki/File:Jabiru_mycteria_in_Southern_Pantanal,_Brazil,_24-07-2025.webm), by Jcornelius, licence CC BY-SA 4.0.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 48. Patagonia (Urdu)
+
+- Photo: [Perito Moreno Glacier Patagonia Argentina Luca Galuzzi 2005.JPG](https://commons.wikimedia.org/wiki/File:Perito_Moreno_Glacier_Patagonia_Argentina_Luca_Galuzzi_2005.JPG), by Luca Galuzzi (Lucag), licence CC BY-SA 2.5.
+- Photo: [Landscape of patagonia.jpg](https://commons.wikimedia.org/wiki/File:Landscape_of_patagonia.jpg), by Wolf Schram, licence CC0.
+- Photo: [Llao Llao Peninsula.jpg](https://commons.wikimedia.org/wiki/File:Llao_Llao_Peninsula.jpg), by Fernando, licence CC BY-SA 4.0.
+- Photo: [Chile (8), Patagonia, Cerro Castillo, village scene.JPG](https://commons.wikimedia.org/wiki/File:Chile_(8),_Patagonia,_Cerro_Castillo,_village_scene.JPG), by Vincent van Zeijst, licence CC BY-SA 3.0.
+- Clip: [Time-lapse of Patagonia, Argentina.webm](https://commons.wikimedia.org/wiki/File:Time-lapse_of_Patagonia,_Argentina.webm), by Erico Schulz, licence CC BY 3.0.
+- Clip: [Low clouds, fog and snow in Patagonia (CIRA 2018-06-11).webm](https://commons.wikimedia.org/wiki/File:Low_clouds,_fog_and_snow_in_Patagonia_(CIRA_2018-06-11).webm), by GOES imagery: CSU/CIRA & NOAA, licence Public domain.
 - Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
 
 ## Licence of this project
