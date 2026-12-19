@@ -31,6 +31,7 @@ Fifty short geography videos made from real photos and clips from open-licence s
 | 02 | Urdu | [videos/02-aravalli-ur.mp4](videos/02-aravalli-ur.mp4) | Aravalli Range | اراولی کا پہاڑی سلسلہ |
 | 03 | English | [videos/03-himalaya-en.mp4](videos/03-himalaya-en.mp4) | The Himalayas | ہمالیہ |
 | 04 | Urdu | [videos/04-ganga-ur.mp4](videos/04-ganga-ur.mp4) | River Ganga | دریائے گنگا |
+| 05 | English | [videos/05-yamuna-en.mp4](videos/05-yamuna-en.mp4) | River Yamuna | دریائے جمنا |
 
 ## Credits and licences
 
@@ -70,6 +71,14 @@ Derivative work:  UnpetitproleX, licence CC BY-SA 4.0.
 - Photo: [RiverGangaBeauty.jpg](https://commons.wikimedia.org/wiki/File:RiverGangaBeauty.jpg), by Nihit Saxena, licence CC BY-SA 3.0.
 - Clip: [Ganga Aarti - Sacred Ritual on the Banks of River Ganga 09.webm](https://commons.wikimedia.org/wiki/File:Ganga_Aarti_-_Sacred_Ritual_on_the_Banks_of_River_Ganga_09.webm), by Shoot stufz, licence CC BY-SA 4.0.
 - Clip: [Ganga Aarti - Sacred Ritual on the Banks of River Ganga 04.webm](https://commons.wikimedia.org/wiki/File:Ganga_Aarti_-_Sacred_Ritual_on_the_Banks_of_River_Ganga_04.webm), by Shoot stufz, licence CC BY-SA 4.0.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 05. River Yamuna (English)
+
+- Photo: [YM22 00 Yamuna view from Rana chatti.jpg](https://commons.wikimedia.org/wiki/File:YM22_00_Yamuna_view_from_Rana_chatti.jpg), by VasuVR, licence CC BY-SA 4.0.
+- Photo: [1 River Yamuna behind the Taj Mahal Agra India March 2014.jpg](https://commons.wikimedia.org/wiki/File:1_River_Yamuna_behind_the_Taj_Mahal_Agra_India_March_2014.jpg), by Connie Ma, licence CC BY-SA 2.0.
+- Photo: [Purana quila side landscape view with yamuna river.JPG](https://commons.wikimedia.org/wiki/File:Purana_quila_side_landscape_view_with_yamuna_river.JPG), by Pawade2, licence CC BY-SA 3.0.
+- Photo: [YamunaRiver.jpg](https://commons.wikimedia.org/wiki/File:YamunaRiver.jpg), by Thorsten Vieth from Bangalore, India, licence CC BY-SA 2.0.
 - Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
 
 ## Licence of this project
