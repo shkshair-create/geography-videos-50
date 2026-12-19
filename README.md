@@ -68,6 +68,7 @@ Fifty short geography videos made from real photos and clips from open-licence s
 | 39 | English | [videos/39-tigris-euphrates-en.mp4](videos/39-tigris-euphrates-en.mp4) | Tigris and Euphrates | دجلہ اور فرات |
 | 40 | Urdu | [videos/40-caspian-sea-ur.mp4](videos/40-caspian-sea-ur.mp4) | Caspian Sea | بحیرہ کیسپین |
 | 41 | English | [videos/41-iranian-plateau-en.mp4](videos/41-iranian-plateau-en.mp4) | Iranian Plateau | ایرانی سطح مرتفع |
+| 42 | Urdu | [videos/42-anatolia-ur.mp4](videos/42-anatolia-ur.mp4) | Anatolia | اناطولیہ |
 
 ## Credits and licences
 
@@ -442,6 +443,14 @@ Pitteri, Giovanni Marco, licence Public domain.
 - Photo: [Persian Plateau Scenery - Western Iran - 02 (7423452538).jpg](https://commons.wikimedia.org/wiki/File:Persian_Plateau_Scenery_-_Western_Iran_-_02_(7423452538).jpg), by Adam Jones from Kelowna, BC, Canada, licence CC BY-SA 2.0.
 - Photo: [Feldspar mine in Bidakhvid Yazd Iran 01.jpg](https://commons.wikimedia.org/wiki/File:Feldspar_mine_in_Bidakhvid_Yazd_Iran_01.jpg), by Z110, licence CC BY-SA 4.0.
 - Photo: [قلل مرتفع منطقه بیداخوید.jpg](https://commons.wikimedia.org/wiki/File:%D9%82%D9%84%D9%84_%D9%85%D8%B1%D8%AA%D9%81%D8%B9_%D9%85%D9%86%D8%B7%D9%82%D9%87_%D8%A8%DB%8C%D8%AF%D8%A7%D8%AE%D9%88%DB%8C%D8%AF.jpg), by Z110, licence CC BY-SA 4.0.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 42. Anatolia (Urdu)
+
+- Photo: [Anatolia 2020.jpg](https://commons.wikimedia.org/wiki/File:Anatolia_2020.jpg), by Antoloji, licence CC BY-SA 4.0.
+- Photo: [Ravenna, S.Apollinare nuovo, SS. Anatolia & Vittoria.JPG](https://commons.wikimedia.org/wiki/File:Ravenna,_S.Apollinare_nuovo,_SS._Anatolia_%26_Vittoria.JPG), by Sailko, derivative by Fulvio314, licence CC BY-SA 3.0.
+- Clip: [Mount Ararat orbit with path names, PeakNav 3D terrain render.webm](https://commons.wikimedia.org/wiki/File:Mount_Ararat_orbit_with_path_names,_PeakNav_3D_terrain_render.webm), by Upabjojr, licence CC BY 4.0.
+- Clip: [Mount Ararat orbit with path names, PeakNav 3D terrain render, vertical.webm](https://commons.wikimedia.org/wiki/File:Mount_Ararat_orbit_with_path_names,_PeakNav_3D_terrain_render,_vertical.webm), by Upabjojr, licence CC BY 4.0.
 - Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
 
 ## Licence of this project
