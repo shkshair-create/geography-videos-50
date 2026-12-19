@@ -60,6 +60,10 @@ Fifty short geography videos made from real photos and clips from open-licence s
 | 31 | English | [videos/31-mekong-river-en.mp4](videos/31-mekong-river-en.mp4) | Mekong River | دریائے میکانگ |
 | 32 | Urdu | [videos/32-great-barrier-reef-ur.mp4](videos/32-great-barrier-reef-ur.mp4) | Great Barrier Reef | گریٹ بیرئیر ریف |
 | 33 | English | [videos/33-great-dividing-range-en.mp4](videos/33-great-dividing-range-en.mp4) | Great Dividing Range | گریٹ ڈیوائیڈنگ رینج |
+| 34 | Urdu | [videos/34-mount-kilimanjaro-ur.mp4](videos/34-mount-kilimanjaro-ur.mp4) | Mount Kilimanjaro | ماؤنٹ کلیمنجارو |
+| 35 | English | [videos/35-atlas-mountains-en.mp4](videos/35-atlas-mountains-en.mp4) | Atlas Mountains | اٹلس پہاڑ |
+| 36 | Urdu | [videos/36-zambezi-river-ur.mp4](videos/36-zambezi-river-ur.mp4) | Zambezi River | دریائے زیمبیزی |
+| 37 | English | [videos/37-sahel-en.mp4](videos/37-sahel-en.mp4) | The Sahel | الساحل |
 
 ## Credits and licences
 
@@ -365,6 +369,43 @@ Pitteri, Giovanni Marco, licence Public domain.
 - Photo: [Australian Jews by SA1.jpg](https://commons.wikimedia.org/wiki/File:Australian_Jews_by_SA1.jpg), by Sergey Kondrashov, licence CC BY-SA 4.0.
 - Photo: [FMIB 36625 Map of Broken Bay, Including Pitt and Brisbane Waters.jpeg](https://commons.wikimedia.org/wiki/File:FMIB_36625_Map_of_Broken_Bay,_Including_Pitt_and_Brisbane_Waters.jpeg), by Lindsay G. Thompson, licence Public domain.
 - Clip: [Arianespace TV - VS21 Succesful Mission.webm](https://commons.wikimedia.org/wiki/File:Arianespace_TV_-_VS21_Succesful_Mission.webm), by Arianespace, licence CC BY 3.0.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 34. Mount Kilimanjaro (Urdu)
+
+- Photo: [Kilimanjaro, Tanzania, 2024-05-22, DD 110.jpg](https://commons.wikimedia.org/wiki/File:Kilimanjaro,_Tanzania,_2024-05-22,_DD_110.jpg), by Diego Delso, licence CC BY-SA 4.0.
+- Photo: [Kilimanjaro, Tanzania, 2024-05-22, DD 109.jpg](https://commons.wikimedia.org/wiki/File:Kilimanjaro,_Tanzania,_2024-05-22,_DD_109.jpg), by Diego Delso, licence CC BY-SA 4.0.
+- Photo: [Climbers Barranco Wall Kilimanjaro Tanzania.jpg](https://commons.wikimedia.org/wiki/File:Climbers_Barranco_Wall_Kilimanjaro_Tanzania.jpg), by Altezzatravel, licence CC BY-SA 4.0.
+- Photo: [Trekking Barranco Valley Kilimanjaro Tanzania.jpg](https://commons.wikimedia.org/wiki/File:Trekking_Barranco_Valley_Kilimanjaro_Tanzania.jpg), by Altezzatravel, licence CC BY-SA 4.0.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 35. Atlas Mountains (English)
+
+- Photo: [Anraz Ouirgane Atlas Mountains Oct25 A7CR 08751-5 HDR1.jpg](https://commons.wikimedia.org/wiki/File:Anraz_Ouirgane_Atlas_Mountains_Oct25_A7CR_08751-5_HDR1.jpg), by This Photo was taken by Timothy A. Gonsalves.  Feel free to use my photos, but please mention me as the author.  I would, licence CC BY-SA 4.0.
+- Photo: [Arhbalou High Atlas Al Haouz Morocco Oct25 A7CR 08381.jpg](https://commons.wikimedia.org/wiki/File:Arhbalou_High_Atlas_Al_Haouz_Morocco_Oct25_A7CR_08381.jpg), by This Photo was taken by Timothy A. Gonsalves.  Feel free to use my photos, but please mention me as the author.  I would, licence CC BY-SA 4.0.
+- Photo: [Djebel Ayachi, Eastern High Atlas, Morocco.jpg](https://commons.wikimedia.org/wiki/File:Djebel_Ayachi,_Eastern_High_Atlas,_Morocco.jpg), by Mounir Neddi, licence CC BY-SA 4.0.
+- Photo: [Atlas mountains -6-.jpg](https://commons.wikimedia.org/wiki/File:Atlas_mountains_-6-.jpg), by Zemmama Chaimaa, licence CC BY-SA 4.0.
+- Clip: [Zgh fr tirHHalin ⵜⵉⵕⵃⵃⴰⵍⵉⵏ.webm](https://commons.wikimedia.org/wiki/File:Zgh_fr_tirHHalin_%E2%B5%9C%E2%B5%89%E2%B5%95%E2%B5%83%E2%B5%83%E2%B4%B0%E2%B5%8D%E2%B5%89%E2%B5%8F.webm), by Lucyin, licence CC BY-SA 4.0.
+- Clip: [KSC-04-S-00098 (van 040804 why).webm](https://commons.wikimedia.org/wiki/File:KSC-04-S-00098_(van_040804_why).webm), by NASA Kennedy Space Center, licence Public domain.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 36. Zambezi River (Urdu)
+
+- Photo: [Dead Elephant (The Victoria Falls, Zambezi River, Sketched on the Spot) (1865) — Thomas Baines.jpg](https://commons.wikimedia.org/wiki/File:Dead_Elephant_(The_Victoria_Falls,_Zambezi_River,_Sketched_on_the_Spot)_(1865)_%E2%80%94_Thomas_Baines.jpg), by Thomas Baines, licence Public domain.
+- Photo: [WV banner Mana Pools National Park Zambezi river landscape.jpg](https://commons.wikimedia.org/wiki/File:WV_banner_Mana_Pools_National_Park_Zambezi_river_landscape.jpg), by Craig Chipperfield, licence CC0.
+- Photo: [Victoria Falls from the western edge of the chasm Dead Elephant (The Victoria Falls, Zambezi River, Sketched on the Spot) (1865) — Thomas Baines.jpg](https://commons.wikimedia.org/wiki/File:Victoria_Falls_from_the_western_edge_of_the_chasm_Dead_Elephant_(The_Victoria_Falls,_Zambezi_River,_Sketched_on_the_Spot)_(1865)_%E2%80%94_Thomas_Baines.jpg), by Thomas Baines, licence Public domain.
+- Photo: [Gwaserivier, Mashumbi Pools, middel-Zambezivallei.jpg](https://commons.wikimedia.org/wiki/File:Gwaserivier,_Mashumbi_Pools,_middel-Zambezivallei.jpg), by JMK, licence CC BY-SA 3.0.
+- Clip: [Boswell by the Zambezi river.webm](https://commons.wikimedia.org/wiki/File:Boswell_by_the_Zambezi_river.webm), by Lennart Hessel, licence CC BY 3.0.
+- Clip: [كروز نهر زامبيزى وفرس النهر.webm](https://commons.wikimedia.org/wiki/File:%D9%83%D8%B1%D9%88%D8%B2_%D9%86%D9%87%D8%B1_%D8%B2%D8%A7%D9%85%D8%A8%D9%8A%D8%B2%D9%89_%D9%88%D9%81%D8%B1%D8%B3_%D8%A7%D9%84%D9%86%D9%87%D8%B1.webm), by Egyamer52, licence CC BY-SA 4.0.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 37. The Sahel (English)
+
+- Photo: [Gleaming Waters in the Sahel (154134).jpg](https://commons.wikimedia.org/wiki/File:Gleaming_Waters_in_the_Sahel_(154134).jpg), by Astronaut photograph ISS072-E-400084 was acquired on December 21, 2024, with a Nikon Z9 digital camera using a focal len, licence Public domain.
+- Photo: [Sahel Al-koura.JPG](https://commons.wikimedia.org/wiki/File:Sahel_Al-koura.JPG), by Naseem abi shaheen at English Wikipedia, licence CC BY-SA 3.0.
+- Photo: [Rainy Season Floods in the Sahel (15374).jpg](https://commons.wikimedia.org/wiki/File:Rainy_Season_Floods_in_the_Sahel_(15374).jpg), by NASA images created by Jesse Allen, Earth Observatory, using data obtained from the MODIS Rapid Response team., licence Public domain.
+- Clip: [Video of Talat Bouazza Sahel Beach - Mimid Resort - November 2023.webm](https://commons.wikimedia.org/wiki/File:Video_of_Talat_Bouazza_Sahel_Beach_-_Mimid_Resort_-_November_2023.webm), by Anass Sedrati, licence CC BY-SA 4.0.
+- Clip: [Responding to the COVID-19 Pandemic Amid Multi-layered Crises in the Sahel.webm](https://commons.wikimedia.org/wiki/File:Responding_to_the_COVID-19_Pandemic_Amid_Multi-layered_Crises_in_the_Sahel.webm), by IOM - UN Migration, licence CC BY 3.0.
 - Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
 
 ## Licence of this project
