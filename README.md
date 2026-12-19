@@ -1,6 +1,6 @@
 # Geography Videos: 50 short films (25 Urdu, 25 English)
 
-Fifty short geography videos made from real photos and clips from open-licence sources, a map animation, data graphics, lower-thirds, sound effects, and generated narration. One language per video, never mixed. Odd-numbered videos are in English and even-numbered videos are in Urdu.
+Fifty short geography videos made from real photos and clips from open-licence sources, a map animation, lower-third captions, sound effects, and generated narration. One language per video, never mixed. Odd-numbered videos are in English and even-numbered videos are in Urdu.
 
 - Watch on the web: https://shkshair-create.github.io/geography-videos-50/
 - Map animation: [Map Motion Engine](https://shkshair-create.github.io/map-motion-engine/)
@@ -32,6 +32,12 @@ Fifty short geography videos made from real photos and clips from open-licence s
 | 03 | English | [videos/03-himalaya-en.mp4](videos/03-himalaya-en.mp4) | The Himalayas | ہمالیہ |
 | 04 | Urdu | [videos/04-ganga-ur.mp4](videos/04-ganga-ur.mp4) | River Ganga | دریائے گنگا |
 | 05 | English | [videos/05-yamuna-en.mp4](videos/05-yamuna-en.mp4) | River Yamuna | دریائے جمنا |
+| 06 | Urdu | [videos/06-brahmaputra-ur.mp4](videos/06-brahmaputra-ur.mp4) | Brahmaputra River | دریائے برہم پترا |
+| 07 | English | [videos/07-indus-river-en.mp4](videos/07-indus-river-en.mp4) | Indus River | دریائے سندھ |
+| 08 | Urdu | [videos/08-karakoram-ur.mp4](videos/08-karakoram-ur.mp4) | Karakoram Range | قراقرم کا پہاڑی سلسلہ |
+| 09 | English | [videos/09-hindu-kush-en.mp4](videos/09-hindu-kush-en.mp4) | Hindu Kush | ہندوکش |
+| 10 | Urdu | [videos/10-deccan-plateau-ur.mp4](videos/10-deccan-plateau-ur.mp4) | Deccan Plateau | دکن کا سطح مرتفع |
+| 11 | English | [videos/11-western-ghats-en.mp4](videos/11-western-ghats-en.mp4) | Western Ghats | مغربی گھاٹ |
 
 ## Credits and licences
 
@@ -79,6 +85,61 @@ Derivative work:  UnpetitproleX, licence CC BY-SA 4.0.
 - Photo: [1 River Yamuna behind the Taj Mahal Agra India March 2014.jpg](https://commons.wikimedia.org/wiki/File:1_River_Yamuna_behind_the_Taj_Mahal_Agra_India_March_2014.jpg), by Connie Ma, licence CC BY-SA 2.0.
 - Photo: [Purana quila side landscape view with yamuna river.JPG](https://commons.wikimedia.org/wiki/File:Purana_quila_side_landscape_view_with_yamuna_river.JPG), by Pawade2, licence CC BY-SA 3.0.
 - Photo: [YamunaRiver.jpg](https://commons.wikimedia.org/wiki/File:YamunaRiver.jpg), by Thorsten Vieth from Bangalore, India, licence CC BY-SA 2.0.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 06. Brahmaputra River (Urdu)
+
+- Photo: [Brahmaputra river landscape, Mymensingh.jpg](https://commons.wikimedia.org/wiki/File:Brahmaputra_river_landscape,_Mymensingh.jpg), by Eulica, licence CC BY-SA 4.0.
+- Photo: [Brahmaputra river in Majuli Island.jpg](https://commons.wikimedia.org/wiki/File:Brahmaputra_river_in_Majuli_Island.jpg), by Paramasha, licence CC BY-SA 4.0.
+- Photo: [Mymensingh Landscape 60.jpg](https://commons.wikimedia.org/wiki/File:Mymensingh_Landscape_60.jpg), by IqbalHossain, licence CC BY-SA 4.0.
+- Photo: [Mymensingh Landscape 61.jpg](https://commons.wikimedia.org/wiki/File:Mymensingh_Landscape_61.jpg), by IqbalHossain, licence CC BY-SA 4.0.
+- Clip: [Collecting LIDAR data over the Ganges and Brahmaputra River Basin.ogv](https://commons.wikimedia.org/wiki/File:Collecting_LIDAR_data_over_the_Ganges_and_Brahmaputra_River_Basin.ogv), by NASA/Goddard Space Flight Center, licence Public domain.
+- Clip: [River flowing.webm](https://commons.wikimedia.org/wiki/File:River_flowing.webm), by Himanshum14, licence CC BY-SA 4.0.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 07. Indus River (English)
+
+- Photo: [Indus Valley near Leh.jpg](https://commons.wikimedia.org/wiki/File:Indus_Valley_near_Leh.jpg), by KennyOMG, licence CC BY-SA 3.0.
+- Photo: [Thiksey, Indus River Valley, Landscape of Ladakh, North India.jpg](https://commons.wikimedia.org/wiki/File:Thiksey,_Indus_River_Valley,_Landscape_of_Ladakh,_North_India.jpg), by Vyacheslav Argenberg, licence CC BY 4.0.
+- Photo: [Indus River, Ladakh, India.jpg](https://commons.wikimedia.org/wiki/File:Indus_River,_Ladakh,_India.jpg), by Vyacheslav Argenberg, licence CC BY 4.0.
+- Photo: [Indus river Landscape view.jpg](https://commons.wikimedia.org/wiki/File:Indus_river_Landscape_view.jpg), by Fahad Anees, licence CC BY-SA 4.0.
+- Clip: [Indus River in Ladakh.webm](https://commons.wikimedia.org/wiki/File:Indus_River_in_Ladakh.webm), by Rajani Gairshail, licence CC BY-SA 4.0.
+- Clip: [Indus Nanga Parbat Himalayas from Khyber Pakhtunkhwa.webm](https://commons.wikimedia.org/wiki/File:Indus_Nanga_Parbat_Himalayas_from_Khyber_Pakhtunkhwa.webm), by Fowler&fowler, licence CC BY-SA 4.0.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 08. Karakoram Range (Urdu)
+
+- Photo: [Western Karakorams Aerial View.jpg](https://commons.wikimedia.org/wiki/File:Western_Karakorams_Aerial_View.jpg), by Moiz Ismaili, licence CC BY-SA 4.0.
+- Photo: [3 highest ranges.JPG](https://commons.wikimedia.org/wiki/File:3_highest_ranges.JPG), by Adilriaz786, licence CC BY-SA 4.0.
+- Photo: [Landscape of world three highest mountain junction point.jpg](https://commons.wikimedia.org/wiki/File:Landscape_of_world_three_highest_mountain_junction_point.jpg), by Awais Qarni Rajput, licence CC BY-SA 4.0.
+- Photo: [BraldoValley.jpg](https://commons.wikimedia.org/wiki/File:BraldoValley.jpg), by MehdiShahid, licence CC BY-SA 4.0.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 09. Hindu Kush (English)
+
+- Photo: [Tirich Mir Hindu Kush Chitral; Tahsin Shah 06.jpg](https://commons.wikimedia.org/wiki/File:Tirich_Mir_Hindu_Kush_Chitral;_Tahsin_Shah_06.jpg), by Tahsin A Shah, licence CC BY-SA 4.0.
+- Photo: [Landscape in Paktia Province.jpg](https://commons.wikimedia.org/wiki/File:Landscape_in_Paktia_Province.jpg), by Fred W. Baker III, licence Public domain.
+- Photo: [Apollo 9 image of the Namcha Barwa Himal range, AS09-23-3511.jpg](https://commons.wikimedia.org/wiki/File:Apollo_9_image_of_the_Namcha_Barwa_Himal_range,_AS09-23-3511.jpg), by NASA, licence Public domain.
+- Photo: [Afghanistan's Grand Canyon.jpg](https://commons.wikimedia.org/wiki/File:Afghanistan%27s_Grand_Canyon.jpg), by USAID, licence Public domain.
+- Clip: [Eastern Hindu Kush range Pakistan-Afghanistan.webm](https://commons.wikimedia.org/wiki/File:Eastern_Hindu_Kush_range_Pakistan-Afghanistan.webm), by Fowler&fowler, licence CC BY-SA 4.0.
+- Clip: [Aerial video of Hindu Kush Range in Afghanistan.ogv](https://commons.wikimedia.org/wiki/File:Aerial_video_of_Hindu_Kush_Range_in_Afghanistan.ogv), by Obakeneko, licence CC BY 3.0.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 10. Deccan Plateau (Urdu)
+
+- Photo: [Young prince and mentor Met 13.228.10.2.jpg](https://commons.wikimedia.org/wiki/File:Young_prince_and_mentor_Met_13.228.10.2.jpg), by unknown author, licence Public domain.
+- Photo: [Evening Clouds (48330316).jpeg](https://commons.wikimedia.org/wiki/File:Evening_Clouds_(48330316).jpeg), by Manik Hundgenn, licence CC BY-SA 3.0.
+- Photo: [Dekánská krajina u Hajdarábádu.jpg](https://commons.wikimedia.org/wiki/File:Dek%C3%A1nsk%C3%A1_krajina_u_Hajdar%C3%A1b%C3%A1du.jpg), by Zeman, licence CC BY-SA 3.0.
+- Photo: [India - Vellore - 02 - Pretty street backing onto a hill (2317780057).jpg](https://commons.wikimedia.org/wiki/File:India_-_Vellore_-_02_-_Pretty_street_backing_onto_a_hill_(2317780057).jpg), by McKay Savage from London, UK, licence CC BY 2.0.
+- Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
+
+### 11. Western Ghats (English)
+
+- Photo: [Landscapes of Western Ghats from Mullayyanagiri Betta.jpg](https://commons.wikimedia.org/wiki/File:Landscapes_of_Western_Ghats_from_Mullayyanagiri_Betta.jpg), by iMahesh, licence CC BY-SA 4.0.
+- Photo: [A beautiful scenic view of the western ghats during golden hour.jpg](https://commons.wikimedia.org/wiki/File:A_beautiful_scenic_view_of_the_western_ghats_during_golden_hour.jpg), by Sreerag Santhosh, licence CC BY-SA 4.0.
+- Photo: [Amba Ghat Northern Western Ghats IMG001.jpg](https://commons.wikimedia.org/wiki/File:Amba_Ghat_Northern_Western_Ghats_IMG001.jpg), by Phadke09, licence CC BY-SA 4.0.
+- Clip: [Rescue work after Mundakkai devastation.webm](https://commons.wikimedia.org/wiki/File:Rescue_work_after_Mundakkai_devastation.webm), by Makks2010, licence CC0.
+- Clip: [Wayanad Rescue Operation-07 July 2024.webm](https://commons.wikimedia.org/wiki/File:Wayanad_Rescue_Operation-07_July_2024.webm), by Makks2010, licence CC0.
 - Map: Map Motion Engine. Voice: generated. Background tone and sound effects: synthesized.
 
 ## Licence of this project
